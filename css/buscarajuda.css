@@ -1,0 +1,517 @@
+    body {
+      font-family: var(--font-corpo);
+      background: #0c1f10;
+      color: #e8f0e8;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* ── Header fixo ── */
+    .page-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(12,31,16,0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+      padding: 0.9rem var(--sp-8);
+      display: flex;
+      align-items: center;
+      gap: var(--sp-4);
+      justify-content: space-between;
+    }
+
+    /* ── Hamburger ── */
+    .hamburger {
+      display: flex; flex-direction: column; gap: 5px;
+      padding: 0.45rem; background: none; border: none; cursor: pointer;
+      flex-shrink: 0;
+    }
+    .hamburger span {
+      display: block; width: 22px; height: 2px; border-radius: 999px;
+      background: rgba(255,255,255,0.65); transition: background 0.2s;
+    }
+    .hamburger:hover span { background: #fff; }
+
+    /* ── Overlay ── */
+    .menu-overlay {
+      position: fixed; inset: 0; background: rgba(0,0,0,0.30);
+      z-index: 400; opacity: 0; pointer-events: none; transition: opacity 0.3s;
+    }
+    .menu-overlay.is-open { opacity: 1; pointer-events: all; }
+
+    /* ── Menu lateral ── */
+    .side-menu {
+      position: fixed; inset-block: 0; right: 0; width: 290px;
+      background: #fff; z-index: 500; display: flex; flex-direction: column;
+      padding: 1.5rem; transform: translateX(100%);
+      transition: transform 0.35s cubic-bezier(0.4,0,0.2,1);
+      box-shadow: -4px 0 32px rgba(0,0,0,0.15);
+    }
+    .side-menu.is-open { transform: translateX(0); }
+
+    .side-menu__top {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-bottom: 1.5rem;
+    }
+    .side-menu__label {
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em;
+      text-transform: uppercase; color: #888;
+    }
+    .side-menu__close {
+      width: 32px; height: 32px; border-radius: 999px; background: #f0f0f0;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1rem; color: #666; cursor: pointer; border: none;
+      transition: background 0.2s;
+    }
+    .side-menu__close:hover { background: #e4e4e4; }
+
+    .side-menu__nav { display: flex; flex-direction: column; gap: 0.4rem; flex: 1; }
+
+    .side-menu__item {
+      display: flex; align-items: center; gap: 0.9rem;
+      padding: 0.7rem 0.9rem; border-radius: 0.75rem;
+      transition: background 0.2s; text-decoration: none;
+      color: #1a1a1a;
+    }
+    .side-menu__item:hover { background: #f5f5f5; }
+    .side-menu__item.is-active { background: #A8DCAB; }
+
+    .side-menu__icon {
+      width: 34px; height: 34px; border-radius: 999px;
+      background: rgba(0,0,0,0.06); display: flex; align-items: center;
+      justify-content: center; flex-shrink: 0; color: #666;
+    }
+    .side-menu__item.is-active .side-menu__icon { background: #509753; color: #fff; }
+
+    .side-menu__text strong { display: block; font-size: 0.855rem; font-weight: 600; color: #1a1a1a; }
+    .side-menu__text small  { font-size: 0.72rem; color: #888; }
+
+    .side-menu__footer {
+      font-size: 0.68rem; color: #ccc; line-height: 1.5;
+      padding-top: 1rem; border-top: 1px solid #f0f0f0; margin-top: 0.5rem;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--sp-2);
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: rgba(255,255,255,0.55);
+      transition: color 0.2s;
+    }
+
+    .back-link:hover { color: #fff; }
+
+    .city-badge {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      background: rgba(80,151,83,0.2);
+      color: #7dd880;
+      padding: 0.25rem 0.85rem;
+      border-radius: var(--r-full);
+      border: 1px solid rgba(80,151,83,0.3);
+    }
+
+    /* ── Hero ── */
+    .page-hero {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: var(--sp-12) var(--sp-8) var(--sp-8);
+    }
+
+    .page-hero__title {
+      font-family: var(--font-titulo);
+      font-size: clamp(2.8rem, 5vw, 4rem);
+      font-weight: 400;
+      line-height: 1.05;
+      color: #fff;
+      margin-bottom: var(--sp-5);
+    }
+
+    .page-hero__title em {
+      display: block;
+      font-style: italic;
+      color: #6dd97a;
+    }
+
+    .page-hero__desc {
+      font-size: 0.925rem;
+      color: rgba(255,255,255,0.6);
+      line-height: 1.75;
+      max-width: 540px;
+    }
+
+    /* ── Filtro ── */
+    .filter-bar {
+      max-width: 860px;
+      margin: 0 auto var(--sp-8);
+      padding: 0 var(--sp-8);
+    }
+
+    .filter-bar__label {
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.35);
+      display: block;
+      margin-bottom: var(--sp-3);
+    }
+
+    .filter-bar__pills {
+      display: flex;
+      gap: var(--sp-2);
+      flex-wrap: wrap;
+    }
+
+    .filter-pill {
+      font-size: 0.8rem;
+      font-weight: 500;
+      padding: 0.45rem 1.1rem;
+      border-radius: var(--r-full);
+      border: 1.5px solid rgba(255,255,255,0.15);
+      background: transparent;
+      color: rgba(255,255,255,0.65);
+      cursor: pointer;
+      transition: all 0.2s;
+      font-family: var(--font-corpo);
+    }
+
+    .filter-pill:hover {
+      border-color: rgba(109,217,122,0.5);
+      color: #6dd97a;
+    }
+
+    .filter-pill.is-active {
+      background: #4db85a;
+      border-color: #4db85a;
+      color: #fff;
+    }
+
+    /* ── Grid de clínicas ── */
+    .clinicas {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 var(--sp-8) var(--sp-20);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--sp-5);
+    }
+
+    /* Card */
+    .clinica-card {
+      background: #152d18;
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: var(--r-lg);
+      padding: var(--sp-6);
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-4);
+      transition: border-color 0.2s;
+    }
+
+    .clinica-card:hover {
+      border-color: rgba(109,217,122,0.25);
+    }
+
+    .clinica-card.is-hidden { display: none; }
+
+    /* Topo do card */
+    .clinica-card__top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: var(--sp-3);
+    }
+
+    .clinica-card__categoria {
+      font-size: 0.63rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.35);
+    }
+
+    .clinica-card__avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: rgba(255,255,255,0.4);
+    }
+
+    /* Nome e subtítulo */
+    .clinica-card__nome {
+      font-family: var(--font-titulo);
+      font-size: 1.2rem;
+      font-weight: 400;
+      color: #fff;
+      line-height: 1.2;
+    }
+
+    .clinica-card__sub {
+      font-size: 0.78rem;
+      color: rgba(255,255,255,0.45);
+      margin-top: var(--sp-1);
+    }
+
+    /* Contatos */
+    .clinica-card__contatos {
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-2);
+    }
+
+    .clinica-card__contato {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--sp-2);
+      font-size: 0.78rem;
+      color: rgba(255,255,255,0.6);
+      line-height: 1.4;
+    }
+
+    .clinica-card__contato svg {
+      flex-shrink: 0;
+      margin-top: 1px;
+      color: rgba(255,255,255,0.3);
+    }
+
+    /* Seções de tags */
+    .clinica-card__section-label {
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.28);
+      margin-bottom: var(--sp-2);
+    }
+
+    .clinica-card__tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--sp-2);
+    }
+
+    .ctag {
+      font-size: 0.72rem;
+      font-weight: 500;
+      padding: 0.2rem 0.65rem;
+      border-radius: var(--r-full);
+      background: rgba(80,151,83,0.18);
+      color: #7dd880;
+      border: 1px solid rgba(80,151,83,0.25);
+    }
+
+    .ctag--modal {
+      background: rgba(189,146,191,0.15);
+      color: #c9a6cb;
+      border-color: rgba(189,146,191,0.25);
+    }
+
+    .ctag--espec {
+      background: rgba(219,170,166,0.12);
+      color: #c8a090;
+      border-color: rgba(219,170,166,0.2);
+    }
+
+    /* Nota */
+    .clinica-card__nota {
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.38);
+      font-style: italic;
+      line-height: 1.55;
+      border-left: 2px solid rgba(255,255,255,0.1);
+      padding-left: var(--sp-3);
+    }
+
+    /* Botão saiba mais */
+    .clinica-card__btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--sp-2);
+      padding: 0.7rem;
+      border-radius: var(--r-md);
+      background: #4db85a;
+      color: #fff;
+      font-size: 0.82rem;
+      font-weight: 600;
+      font-family: var(--font-corpo);
+      cursor: pointer;
+      border: none;
+      transition: filter 0.2s, transform 0.2s;
+      margin-top: auto;
+      width: 100%;
+      text-align: center;
+    }
+
+    .clinica-card__btn:hover {
+      filter: brightness(1.1);
+      transform: translateY(-1px);
+    }
+
+    /* ── Card CVV (destaque) ── */
+    .cvv-card {
+      grid-column: 1 / -1;
+      background: #1e1a07;
+      border: 1px solid rgba(196,160,32,0.2);
+      border-radius: var(--r-lg);
+      padding: var(--sp-8);
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: var(--sp-8);
+      align-items: center;
+      transition: border-color 0.2s;
+    }
+
+    .cvv-card:hover { border-color: rgba(196,160,32,0.4); }
+
+    /* Visual esquerdo (círculos + coração) */
+    .cvv-card__visual {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 110px;
+      height: 110px;
+      flex-shrink: 0;
+      position: relative;
+    }
+
+    .cvv-card__visual svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .cvv-card__visual-heart {
+      width: 42px;
+      height: 42px;
+      color: #fff;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Conteúdo direito */
+    .cvv-card__body {
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-4);
+    }
+
+    .cvv-badge {
+      display: inline-flex;
+      font-size: 0.63rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      background: rgba(196,160,32,0.2);
+      color: #c9a828;
+      padding: 0.25rem 0.85rem;
+      border-radius: var(--r-full);
+      border: 1px solid rgba(196,160,32,0.3);
+      align-self: flex-start;
+    }
+
+    .cvv-card__title {
+      font-family: var(--font-titulo);
+      font-size: 1.6rem;
+      font-weight: 400;
+      color: #fff;
+      line-height: 1.15;
+    }
+
+    .cvv-card__desc {
+      font-size: 0.875rem;
+      color: rgba(255,255,255,0.55);
+      line-height: 1.7;
+      max-width: 560px;
+    }
+
+    .cvv-card__contatos {
+      display: flex;
+      gap: var(--sp-8);
+      flex-wrap: wrap;
+    }
+
+    .cvv-card__contato {
+      display: flex;
+      align-items: center;
+      gap: var(--sp-2);
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.55);
+    }
+
+    .cvv-card__contato svg { color: rgba(196,160,32,0.6); }
+
+    .cvv-card__btns {
+      display: flex;
+      gap: var(--sp-3);
+      flex-wrap: wrap;
+    }
+
+    .cvv-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--sp-2);
+      padding: 0.7rem 1.5rem;
+      border-radius: var(--r-full);
+      background: #c4a020;
+      color: #1e1a07;
+      font-size: 0.82rem;
+      font-weight: 700;
+      font-family: var(--font-corpo);
+      cursor: pointer;
+      border: none;
+      text-decoration: none;
+      transition: filter 0.2s, transform 0.2s;
+    }
+
+    .cvv-btn:hover { filter: brightness(1.1); transform: translateY(-1px); }
+
+    /* ── Responsivo ── */
+    @media (max-width: 640px) {
+
+    .clinica-card {
+      background: #152d18;
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: var(--r-lg);
+      padding: var(--sp-6);
+      display: flex;
+      flex-direction: row;
+      gap: var(--sp-4);
+      transition: border-color 0.2s;
+      flex-wrap: wrap;
+      max-width: 90%;
+    } 
+
+    .cvv-card {
+      background: #1e1a07;
+      border: 1px solid rgba(196,160,32,0.2);
+      border-radius: var(--r-lg);
+      padding: var(--sp-8);
+      display: flex;
+      grid-template-columns: auto 1fr;
+      gap: var(--sp-8);
+      transition: border-color 0.2s;
+      max-width: 95%;
+      align-items: center;
+      flex-direction: column;
+    }
+
+     .clinicas {padding-inline: var(--sp-5);display: flex;flex-direction: column;align-items: center;}
+      .page-hero { padding-inline: var(--sp-5); }
+      .filter-bar { padding-inline: var(--sp-5); }
+      .clinicas { padding-inline: var(--sp-5); }
+    }

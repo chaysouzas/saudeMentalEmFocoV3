@@ -1,0 +1,569 @@
+{
+  "_instrucoes": {
+    "como_editar": "Cada tema tem 'dicas' e 'afirmacoes'. Adicione, edite ou remova itens livremente.",
+    "estrutura_dica": { "titulo": "string", "texto": "string com **negrito** suportado", "estrategias": ["array de strings"], "alerta": ["array de strings"] },
+    "estrutura_afirmacao": { "frase": "string", "meditacao": "string com **negrito** suportado" }
+  },
+
+  "dicas": {
+    "ansiedade": [
+      {
+        "titulo": "O que é a ansiedade",
+        "texto": "A ansiedade é uma resposta do corpo ao perigo — um sistema de alarme que existe para nos proteger. O problema não é sentir ansiedade, mas quando esse alarme dispara sem ameaça real, ou com uma intensidade que não cabe na situação. Ela aparece no corpo antes de aparecer nos pensamentos: uma pressão no peito, respiração curta, a sensação de que algo está prestes a dar errado.",
+        "alertas": [
+          "Preocupação que gira em loop e você não consegue parar",
+          "Coração acelerado, falta de ar ou tensão muscular sem motivo físico claro",
+          "Evitar situações comuns por antecipação do pior"
+        ],
+        "estrategias": [
+          "**Respire pelo método 4-7-8:** o médico Andrew Weil popularizou essa técnica — inspire por 4 segundos, segure por 7, expire por 8. Esse ritmo ativa o nervo vago e sinaliza ao sistema nervoso que o perigo passou. É fisiologia, não sugestão.",
+          "**Nomeie o que está sentindo:** o neurocientista Matthew Lieberman descobriu, em estudos de neuroimagem, que colocar nome em uma emoção reduz sua intensidade no cérebro. Dizer 'estou ansioso' em voz alta já é um primeiro passo de regulação — não porque resolve a causa, mas porque separa você da emoção.",
+          "**Ancoragem pelos sentidos:** Jon Kabat-Zinn, criador do programa MBSR (Redução de Estresse Baseada em Mindfulness), ensina que trazer atenção ao presente interrompe o ciclo de antecipação que alimenta a ansiedade. Uma forma prática: nomeie 5 coisas que você vê, 4 que pode tocar, 3 que ouve. O problema raramente está acontecendo agora — a mente é que viaja."
+        ]
+      },
+      {
+        "titulo": "Ansiedade no dia a dia",
+        "texto": "O monge budista Haemin Sunim escreveu que a agitação do mundo é, em parte, um reflexo da agitação dentro de nós. Não há como separar o ritmo da vida cotidiana do estado interno que carregamos. Pequenas escolhas de como estruturamos o dia têm efeito real sobre o nível de ansiedade — não porque eliminam as preocupações, mas porque mudam a base a partir da qual as enfrentamos.",
+        "alertas": [
+          "Dificuldade para adormecer por causa de pensamentos que não param",
+          "Irritabilidade desproporcional a situações simples",
+          "Sensação permanente de urgência, mesmo quando não há prazo algum"
+        ],
+        "estrategias": [
+          "**Defina janelas para se informar:** a pesquisadora Brené Brown observa que o consumo constante de notícias mantém o sistema nervoso em estado de alerta permanente, sem que isso nos torne mais informados. Dois ou três momentos fixos no dia são suficientes.",
+          "**Comece o dia antes do celular:** o escritor e pesquisador Cal Newport argumenta que os primeiros minutos da manhã definem o tom cognitivo e emocional das horas seguintes. Dez minutos de movimento leve ou quietude antes de olhar a tela mudam o ponto de partida do dia.",
+          "**Escreva as preocupações:** a psicóloga Sian Beilock pesquisou como escrever sobre o que nos preocupa libera capacidade mental — o cérebro para de manter na memória de trabalho o que já está registrado. Ver os medos no papel também revela o quanto são hipotéticos: coisas que podem acontecer, não coisas que estão acontecendo."
+        ]
+      },
+      {
+        "titulo": "O falatório mental",
+        "texto": "O neurocientista Ethan Kross, da Universidade de Michigan, chama de 'chatter' o fluxo de pensamentos negativos que se repete dentro da cabeça — aquela voz que reavalia, critica e antecipa o pior em loop. Ele não é sinal de fraqueza nem de desequilíbrio. É o cérebro fazendo o que foi treinado para fazer: buscar ameaças. O problema começa quando perdemos a capacidade de reduzir o zoom dessa lente e só enxergamos a adversidade, sem nenhuma perspectiva além dela.",
+        "alertas": [
+          "Pensamentos que giram em torno do mesmo problema sem chegar a lugar nenhum",
+          "Sensação de que a mente não desliga, mesmo em momentos de descanso",
+          "Autocrítica que aparece logo depois de um erro e demora dias para ir embora"
+        ],
+        "estrategias": [
+          "**Fale consigo pelo seu nome:** Kross descobriu que usar o próprio nome ao refletir sobre um problema — em vez de 'eu' — cria distância psicológica e reduz a ativação emocional do cérebro. Em vez de pensar 'por que estou assim?', tente '[seu nome], o que está acontecendo com você agora?'. É um deslocamento pequeno com efeito real.",
+          "**Dê um tempo na natureza:** pesquisas de Kross e outros cientistas mostraram que caminhar em espaços verdes por 90 minutos reduz a ruminação e a atividade nas regiões cerebrais ligadas ao pensamento negativo repetitivo. Não precisa ser floresta. Um parque, uma praça, qualquer contato com o ambiente natural já faz diferença.",
+          "**Escreva para organizar, não para ampliar:** diários de emoções funcionam quando ajudam a criar perspectiva, não quando viram mais um espaço para remoer. Kross recomenda escrever sobre a experiência em terceira pessoa ou como se estivesse aconselhando um amigo — isso ativa o mesmo distanciamento que usamos para ajudar os outros e que raramente usamos conosco."
+        ]
+      }
+    ],
+    "autoestima": [
+      {
+        "titulo": "O que sustenta a autoestima",
+        "texto": "A pesquisadora Kristin Neff, da Universidade do Texas, dedicou décadas ao estudo da autocompaixão e concluiu que autoestima saudável não vem de se sentir especial ou superior — vem de se tratar com a mesma gentileza que ofereceríamos a um amigo em dificuldade. Não é sobre afirmações no espelho nem sobre conquistas grandes. Constrói-se com ações pequenas e repetidas, e com a disposição de não se destruir quando se erra.",
+        "alertas": [
+          "Comparar-se com frequência com pessoas nas redes sociais",
+          "Dificuldade em receber elogios ou reconhecer o próprio esforço",
+          "Autocrítica intensa por erros que, em outra pessoa, você perdoaria facilmente"
+        ],
+        "estrategias": [
+          "**Registre uma conquista por dia:** o psicólogo Martin Seligman, fundador da Psicologia Positiva, descobriu que registrar experiências positivas muda o viés de atenção do cérebro ao longo do tempo. Não precisa ser algo grande — terminar uma tarefa difícil, dizer não quando precisava, cuidar de si mesmo em um dia ruim. Isso conta.",
+          "**Questione a voz crítica:** Kristin Neff propõe um exercício simples: quando um pensamento negativo aparecer sobre você, pergunte 'eu diria isso a alguém que amo?' Se a resposta for não, o pensamento não merece crédito.",
+          "**Volte a algo que você faz bem:** o psicólogo Mihaly Csikszentmihalyi estudou o estado de fluxo — a concentração profunda que acontece quando fazemos algo que nos desafia no nível certo. Dedicar tempo a uma habilidade sua reconecta você com a sensação de competência. Não para provar nada, só para lembrar que você é capaz."
+        ]
+      },
+      {
+        "titulo": "Autoestima e redes sociais",
+        "texto": "O psicólogo Leon Festinger cunhou, nos anos 1950, a teoria da comparação social: tendemos a avaliar nossa própria vida medindo-a em relação à dos outros. Redes sociais não criaram esse impulso — só o alimentaram com uma velocidade e escala sem precedentes. O problema é que comparamos nosso cotidiano inteiro com os melhores momentos alheios. É uma comparação que nunca vai ser justa.",
+        "alertas": [
+          "Sentir-se pior sobre si mesmo depois de usar redes sociais",
+          "Buscar nos números — curtidas, visualizações, seguidores — uma confirmação de valor",
+          "Sensação de que sua vida é menos interessante, menos bonita, menos suficiente"
+        ],
+        "estrategias": [
+          "**Cuide do que você consome:** pesquisadores da Universidade da Pensilvânia mostraram que limitar o uso de redes sociais a 30 minutos por dia reduziu significativamente sentimentos de solidão e depressão. O feed é um ambiente que você pode, em parte, escolher.",
+          "**Defina horários:** evite checar redes ao acordar e antes de dormir. A neurocientista Lisa Feldman Barrett explica que o estado emocional do início e do fim do dia influencia como o cérebro consolida memórias e expectativas — momentos vulneráveis para comparação.",
+          "**Pratique gratidão concreta:** o pesquisador Robert Emmons, da Universidade da Califórnia, mostrou em estudos longitudinais que gratidão específica tem efeito mensurável sobre o bem-estar. Três coisas da sua vida, hoje, que você aprecia. Quanto mais particular, mais real o efeito."
+        ]
+      },
+      {
+        "titulo": "Você não é o que pensa de si mesmo",
+        "texto": "A psicóloga Susan David, de Harvard, chama de 'enredar' o momento em que nos fundimos com nossos próprios pensamentos — quando uma autocrítica deixa de ser um pensamento passageiro e vira uma verdade sobre quem somos. 'Sou burro', 'nunca vou conseguir', 'não mereço' deixam de ser interpretações e passam a funcionar como fatos. O problema não é ter esses pensamentos. É tratá-los como se fossem evidências.",
+        "alertas": [
+          "Frases que começam com 'eu sempre' ou 'eu nunca' aplicadas a si mesmo",
+          "Dificuldade em separar um erro pontual de uma característica permanente",
+          "Aceitar críticas de outros como verdade imediata, sem questionar"
+        ],
+        "estrategias": [
+          "**Nomeie o pensamento como pensamento:** David sugere acrescentar a frase 'estou tendo o pensamento de que...' antes de qualquer autocrítica. Em vez de 'sou incompetente', tente 'estou tendo o pensamento de que sou incompetente'. O conteúdo não muda, mas a relação com ele muda — você deixa de ser o pensamento e passa a observá-lo.",
+          "**Pergunte pelo contexto:** Rafael Santandreu, psicólogo cognitivo, propõe avaliar os próprios erros com os mesmos critérios que usaria para julgar uma situação objetivamente. Um erro num dia ruim, após pouco sono, sob pressão, diz menos sobre quem você é e mais sobre as circunstâncias. O contexto importa tanto quanto o fato.",
+          "**Trate-se como trataria um amigo:** Kristin Neff sistematizou décadas de pesquisa mostrando que autocompaixão não é autoindulgência — é o que permite aprender com os erros sem ser destruído por eles. A pergunta simples é: o que eu diria a alguém que eu gosto se ele tivesse passado por isso?"
+        ]
+      }
+    ],
+    "sono": [
+      {
+        "titulo": "Por que o sono importa",
+        "texto": "Matthew Walker, neurocientista e pesquisador do sono na Universidade da Califórnia em Berkeley, afirma no livro *Por Que Dormimos* que o sono é o maior esforço de saúde que podemos fazer — mais do que dieta e exercício juntos. Durante o sono, o cérebro consolida o que aprendeu, o corpo se repara, e as emoções do dia são processadas. Perder uma noite já afeta humor, memória e imunidade de formas mensuráveis.",
+        "alertas": [
+          "Demorar mais de 30 minutos para adormecer com frequência",
+          "Acordar várias vezes durante a noite sem razão aparente",
+          "Sonolência persistente durante o dia mesmo após horas suficientes de sono"
+        ],
+        "estrategias": [
+          "**Mantenha horários fixos:** Walker explica que dormir e acordar no mesmo horário todos os dias — incluindo fins de semana — é a intervenção mais eficaz para regular o sono. O corpo não distingue segunda de domingo, e a consistência ancora o ritmo circadiano.",
+          "**Crie um ritual de desaceleração:** os 30 minutos antes de dormir importam mais do que se imagina. Walker e outros pesquisadores documentaram que a luz azul das telas suprime a melatonina. Trocar por leitura, música calma ou alongamento suave muda a qualidade do sono.",
+          "**Reserve a cama para dormir:** a técnica de restrição de estímulos, desenvolvida na terapia cognitivo-comportamental para insônia, parte de um princípio simples: trabalhar, comer ou usar o celular na cama ensina o cérebro a associar aquele ambiente com atividade. A cama deveria sinalizar descanso, e só isso."
+        ]
+      },
+      {
+        "titulo": "Quando o estresse rouba o sono",
+        "texto": "É comum que as preocupações apareçam exatamente quando nos deitamos. Não é coincidência — é o primeiro momento de silêncio depois de um dia cheio de estímulos. O cérebro aproveita essa janela para processar o que ficou pendente. O psiquiatra Viktor Frankl observou que a mente humana busca sentido e resolução, e quando não encontra durante o dia, tenta à noite. Entender isso muda a relação com o problema: não é fraqueza, é o sistema funcionando da maneira que conhece.",
+        "alertas": [
+          "Pensamentos acelerados assim que a cabeça toca o travesseiro",
+          "Pesadelos frequentes ou sensação de sono agitado",
+          "Acordar muito cedo sem conseguir voltar a dormir"
+        ],
+        "estrategias": [
+          "**Faça um 'despejo mental' antes de dormir:** pesquisas em psicologia cognitiva mostram que escrever pensamentos e preocupações antes de dormir transfere a carga da mente para o papel — o cérebro para de manter as coisas ativas porque elas já estão registradas. É o que os pesquisadores chamam de offloading cognitivo.",
+          "**Experimente o relaxamento muscular progressivo:** desenvolvida pelo médico Edmund Jacobson nos anos 1920, a técnica consiste em tensionar e soltar cada grupo muscular do corpo, dos pés à cabeça. Décadas de pesquisa confirmam sua eficácia na redução da ativação fisiológica antes do sono.",
+          "**Não olhe o relógio ao acordar no meio da noite:** Walker explica que verificar as horas alimenta a ansiedade sobre quanto tempo falta para o alarme — o que dificulta ainda mais voltar a dormir. Vire o despertador ou coloque o celular fora do alcance."
+        ]
+      }
+    ],
+    "luto": [
+      {
+        "titulo": "Atravessando o luto",
+        "texto": "Elisabeth Kübler-Ross descreveu cinco estágios do luto — negação, raiva, barganha, depressão, aceitação — mas sempre frisou que não são uma sequência obrigatória, e sim formas que a dor pode tomar, em qualquer ordem, por qualquer tempo. O luto não é só a perda de uma pessoa. É a perda de qualquer coisa que importava: um relacionamento, um projeto, uma fase da vida, uma versão de si mesmo. E não tem jeito certo de ser vivido.",
+        "alertas": [
+          "Isolamento prolongado e recusa em aceitar qualquer apoio",
+          "Dificuldade em realizar atividades básicas por semanas seguidas",
+          "Pensamentos de que a vida não tem mais sentido ou propósito"
+        ],
+        "estrategias": [
+          "**Permita-se sentir sem julgamento:** Kübler-Ross e David Kessler, em *Sobre o Luto e o Luto*, escrevem que tentar pular ou apressar as emoções do luto só prolonga o processo. Raiva, alívio, saudade e tristeza podem coexistir — não há emoção errada aqui.",
+          "**Mantenha pequenas âncoras na rotina:** o psicólogo George Bonanno, da Universidade Columbia, pesquisou resiliência em situações de perda e identificou que manter estruturas simples do cotidiano — comer, sair de casa, ter horários — ajuda a não se perder completamente na dor. Não para fingir que está bem, mas para continuar existindo enquanto processa.",
+          "**Fale sobre quem ou o que você perdeu:** David Kessler, que trabalhou ao lado de Kübler-Ross por anos, descreve o ato de compartilhar memórias como uma das formas mais antigas e honestas de processar uma perda. Não é ficar preso no passado — é honrar o que foi real."
+        ]
+      }
+    ],
+    "burnout": [
+      {
+        "titulo": "Reconhecendo o burnout",
+        "texto": "A psicóloga Christina Maslach foi quem primeiro sistematizou o burnout como fenômeno clínico, nos anos 1970. Ela o descreve como um estado de exaustão emocional, despersonalização e redução do senso de realização — resultado de estresse crônico sem recuperação, especialmente no trabalho. Não é preguiça e não é fraqueza. Em 2019, a Organização Mundial da Saúde reconheceu oficialmente o burnout como fenômeno ocupacional.",
+        "alertas": [
+          "Exaustão que não passa mesmo depois de descansar",
+          "Distância ou cinismo crescente em relação ao trabalho ou às pessoas",
+          "Queda no rendimento mesmo com mais esforço"
+        ],
+        "estrategias": [
+          "**Estabeleça limites de horário:** Maslach identificou que a ausência de controle sobre o próprio tempo é um dos principais preditores de burnout. Definir quando o trabalho começa e termina — e respeitar isso para e-mails e mensagens — não é rigidez; é o que torna o descanso possível.",
+          "**Observe o que drena sua energia:** a pesquisadora Emily Nagoski, autora de *Burnout*, explica que o problema muitas vezes não é o estressor em si, mas o ciclo de estresse que nunca se completa. Identificar o que mais exige ajuda a criar espaço para a recuperação que o corpo precisa.",
+          "**Trate recuperação como necessidade:** Nagoski argumenta que sono, movimento e conexão social não são recompensas pelo trabalho feito — são condições para que o trabalho continue sendo possível. Tratar descanso como luxo é parte do problema."
+        ]
+      },
+      {
+        "titulo": "Recuperando-se do burnout",
+        "texto": "Recuperar-se do burnout leva mais tempo do que se espera — e exige mudanças reais, não só uma semana de folga. Christina Maslach observa que o erro mais comum é retornar ao mesmo ambiente e ao mesmo ritmo que causou o esgotamento, sem que nada tenha mudado. A recuperação envolve rever o que é negociável, aprender a pedir ajuda e, muitas vezes, aceitar que algumas coisas precisam mudar de forma permanente.",
+        "alertas": [
+          "Voltar ao ritmo acelerado logo depois de um breve período de descanso",
+          "Negligenciar o corpo — alimentação, sono, movimento — como sinal de esgotamento mental",
+          "Usar substâncias para aguentar o ritmo ou para conseguir descansar"
+        ],
+        "estrategias": [
+          "**Comece pelo menor passo possível:** o psicólogo BJ Fogg, criador da metodologia Tiny Habits, mostra que comportamentos pequenos e consistentes constroem recuperação mais do que grandes gestos esporádicos. Uma caminhada de 15 minutos, uma refeição sem tela, uma hora sem trabalho — e cumprir isso todos os dias.",
+          "**Fale sobre o que está sentindo:** Maslach identificou que o isolamento é tanto sintoma quanto agravante do burnout. Conversar com pessoas de confiança — colegas, gestores, família — pode abrir espaço para mudanças que, de dentro, parecem impossíveis.",
+          "**Considere apoio profissional:** a terapia cognitivo-comportamental tem eficácia comprovada no tratamento do burnout. Não é preciso esperar chegar ao fundo — buscar ajuda mais cedo torna o processo mais curto."
+        ]
+      }
+    ],
+    "relacionamentos": [
+      {
+        "titulo": "O que torna um relacionamento saudável",
+        "texto": "O psicólogo John Gottman passou décadas estudando casais e identificou que a diferença entre relacionamentos que duram e os que se desfazem não está na ausência de conflito — está em como o conflito é atravessado. O que ele chama de 'os quatro cavaleiros' — crítica, desprezo, atitude defensiva e bloqueio emocional — são os padrões que mais corroem vínculos. Relacionamentos saudáveis não são os que não brigam. São os que brigam sem destruir.",
+        "alertas": [
+          "Sentir que precisa se apagar ou se diminuir para que o relacionamento funcione",
+          "Medo de expressar o que pensa por receio de conflito ou rejeição",
+          "Relação que consistentemente drena mais do que nutre"
+        ],
+        "estrategias": [
+          "**Fale sobre o que você sente, não sobre o que o outro fez:** Gottman chama isso de declaração em primeira pessoa — 'me sinto invisível quando isso acontece' abre conversa; 'você sempre ignora o que eu digo' fecha. A diferença é pequena na forma e grande no efeito.",
+          "**Mantenha espaço para você:** a psicóloga Esther Perel argumenta que a autonomia dentro de um relacionamento não o enfraquece — sustenta. Ter interesses próprios, amizades próprias e tempo próprio não é egoísmo. A dependência total de uma única pessoa nunca foi sustentável.",
+          "**Conheça seus limites:** Brené Brown define limites como o que é aceitável e o que não é. Saber o que é inaceitável para você e conseguir comunicar isso com clareza não é egoísmo — é o mínimo de respeito próprio que qualquer vínculo saudável exige."
+        ]
+      }
+    ]
+  },
+
+  "doses": {
+    "ansiedade": [
+      { "titulo": "Respiração 4-7-8", "desc": "Técnica de respiração que ativa o sistema nervoso parassimpático, reduzindo a resposta de ansiedade em minutos.", "tipo": "PRÁTICA", "pratica": "Inspire pelo nariz por 4 segundos. Segure o ar por 7 segundos. Expire lentamente pela boca por 8 segundos. Repita 4 vezes. Use sempre que sentir o coração acelerar ou a mente dispersar." },
+      { "titulo": "Ancoragem pelos sentidos", "desc": "Técnica do grounding que interrompe espirais de pensamento ao trazer a atenção de volta ao momento presente.", "tipo": "PRÁTICA", "pratica": "Nomeie 5 coisas que você vê, 4 que você toca, 3 que ouve, 2 que cheira e 1 que saboreia. Não precisa ser em voz alta. O simples ato de nomear redireciona o cérebro do modo de alarme." },
+      { "titulo": "Escrever para soltar", "desc": "Colocar preocupações no papel libera espaço mental e transforma pensamentos difusos em algo concreto e mais manejável.", "tipo": "PERSPECTIVA", "pratica": "Reserve 10 minutos e escreva tudo que está te preocupando — sem filtro, sem correção. No final, leia e sublinhe o que você realmente pode controlar. O resto: solte." },
+      { "titulo": "Fale com você pelo seu nome", "desc": "O neurocientista Ethan Kross descobriu que usar o próprio nome ao refletir sobre um problema cria distância psicológica e reduz a ativação emocional do cérebro.", "tipo": "PRÁTICA", "pratica": "Quando a ansiedade apertar, troque 'por que estou assim?' por '[seu nome], o que está acontecendo com você agora?'. Esse deslocamento de perspectiva tira você de dentro do turbilhão. Você sai do redemoinho e começa a observar de fora." },
+      { "titulo": "O mundo ou a sua mente?", "desc": "Haemin Sunim escreve que quando tudo parece agitado demais, vale parar e perguntar: 'É o mundo que está correndo ou é a minha mente?'", "tipo": "PERSPECTIVA", "pratica": "Da próxima vez que a urgência apertar, sente-se, feche os olhos e pergunte: 'Isso está acontecendo agora ou estou antecipando?' A maior parte da ansiedade mora no futuro — não no presente. Sessenta segundos de pausa mudam o ponto de partida da resposta." }
+    ],
+    "autoestima": [
+      { "titulo": "Carta para si mesmo", "desc": "Escrever para si como se fosse um amigo querido muda o tom interno da autocrítica para algo mais compassivo e construtivo.", "tipo": "PRÁTICA", "pratica": "Pense em algo que te incomoda em você. Agora escreva sobre isso como se estivesse aconselhando um amigo próximo. Use o mesmo cuidado que usaria com ele. Releia sempre que precisar." },
+      { "titulo": "Registro de conquistas", "desc": "O cérebro tem viés de negatividade — ele lembra erros com mais facilidade do que acertos. Criar um registro equilibra essa tendência.", "tipo": "PRÁTICA", "pratica": "Ao final de cada dia, anote 3 coisas que você fez bem — por menores que pareçam. 'Tomei água', 'respondi um e-mail difícil', 'fui gentil'. Ao longo do tempo, esse hábito reconstrói a narrativa que você tem de si mesmo." },
+      { "titulo": "Cuide do corpo como ato de respeito", "desc": "A relação com o corpo influencia diretamente a autoestima. Pequenos gestos de cuidado físico comunicam internamente que você merece atenção.", "tipo": "PERSPECTIVA", "pratica": "Escolha um ritual simples — uma caminhada curta, uma refeição com atenção, dormir no horário. Não como punição ou obrigação, mas como um ato de respeito a si mesmo. Repita amanhã." },
+      { "titulo": "Você não é o seu pensamento", "desc": "Susan David chama de 'enredar' o momento em que nos fundimos com nossos pensamentos e paramos de ver que eles são apenas pensamentos — não fatos, não ordens, não quem você é.", "tipo": "PERSPECTIVA", "pratica": "Quando um pensamento autocrítico aparecer, acrescente antes dele: 'Estou tendo o pensamento de que...'. Por exemplo: 'Estou tendo o pensamento de que não sou bom o suficiente.' O pensamento não some, mas você para de ser ele — passa a observá-lo." }
+    ],
+    "sono": [
+      { "titulo": "Relaxamento muscular progressivo", "desc": "Técnica desenvolvida por Edmund Jacobson que usa o contraste entre tensão e relaxamento para liberar o estresse físico acumulado, facilitando o sono.", "tipo": "PRÁTICA", "pratica": "Deitado, comece pelos pés: contraia fortemente por 5 segundos, depois solte. Suba pelos tornozelos, panturrilhas, coxas, abdômen, mãos, braços, ombros e rosto. Ao final, perceba a diferença entre o corpo tenso e o relaxado." },
+      { "titulo": "Higiene digital antes de dormir", "desc": "A luz azul das telas inibe a melatonina, o hormônio do sono. Reduzir a exposição 1 hora antes de deitar é uma das mudanças com mais evidência científica.", "tipo": "PERSPECTIVA", "pratica": "Escolha um horário de 'desconexão' — 30 a 60 minutos antes de dormir. Substitua as telas por leitura física, música calma, anotações no diário ou respiração guiada. Não precisa ser perfeito para fazer diferença." },
+      { "titulo": "Horário consistente de acordar", "desc": "O ritmo circadiano responde mais ao horário de acordar do que ao de dormir. Manter um horário fixo ao acordar — mesmo nos fins de semana — regula o ciclo com mais eficiência.", "tipo": "PERSPECTIVA", "pratica": "Escolha um horário de acordar e mantenha por 2 semanas, independente de quando dormiu. Ao começar a sentir sono mais cedo, vá para a cama progressivamente mais cedo. O ciclo se ajusta sozinho." }
+    ],
+    "luto": [
+      { "titulo": "O luto não tem prazo", "desc": "O modelo dos '5 estágios do luto' é útil como mapa, não como regra. Sentir raiva, negação e tristeza de forma não linear é normal — não é fraqueza.", "tipo": "PERSPECTIVA", "pratica": "Se alguém cobrar que 'já passou tempo suficiente', responda internamente: luto não é fraqueza a ser superada. É amor sem lugar para ir. Permita-se sentir no seu ritmo." },
+      { "titulo": "Rituais de memória", "desc": "Criar rituais que honram o que foi perdido dá ao luto uma forma concreta. Isso não prolonga a dor — pelo contrário, dá a ela um espaço saudável.", "tipo": "PRÁTICA", "pratica": "Escreva uma carta para quem ou o que você perdeu. Ou crie um ritual simples: acender uma vela, ouvir uma música, visitar um lugar. Não precisa ser grande. Precisa ser verdadeiro para você." },
+      { "titulo": "Permitir pausas na dor", "desc": "Sentir momentos de alegria enquanto se está em luto não é traição — é saúde. O cérebro precisa de alternância para processar experiências intensas.", "tipo": "PERSPECTIVA", "pratica": "Se você sorriu hoje, não sinta culpa. Permita que esses momentos existam sem explicação. Eles não apagam o que você sente — coexistem com ele." }
+    ],
+    "burnout": [
+      { "titulo": "Identificar o que drena", "desc": "Burnout raramente acontece de uma vez. Ele se constrói em camadas de pequenas exaustões ignoradas. Identificar o que drena é o primeiro passo real.", "tipo": "PRÁTICA", "pratica": "Pegue um papel e desenhe duas colunas: 'me dá energia' e 'me esgota'. Liste atividades, pessoas, compromissos. Sem julgamento. Olhe para a coluna da direita — o que ali pode ser reduzido, delegado ou eliminado?" },
+      { "titulo": "Recuperação ativa", "desc": "Descanso não é apenas ausência de trabalho. Para o burnout, é preciso de atividades que genuinamente recarreguem — não apenas que distraiam.", "tipo": "PERSPECTIVA", "pratica": "Scrollar redes sociais geralmente não recupera — só anestesia. Experimente: uma caminhada sem fone, culinária com atenção, conversa sem pressa com alguém próximo. Observe o que genuinamente te deixa mais leve." },
+      { "titulo": "Dizer não como autocuidado", "desc": "Pessoas em burnout costumam ter dificuldade com limites. Aprender a recusar é uma habilidade que se pratica — e que protege a saúde a longo prazo.", "tipo": "PRÁTICA", "pratica": "Antes de aceitar qualquer compromisso novo, pause e pergunte: 'Se fosse amanhã, ainda aceitaria?'. Se a resposta for não, decline com gentileza. 'Não consigo assumir isso agora' é suficiente." }
+    ],
+    "relacionamentos": [
+      { "titulo": "Escuta sem consertar", "desc": "Em conflitos, a maioria das pessoas quer ser ouvida antes de ser aconselhada. Escutar com presença — sem preparar a resposta — transforma a qualidade das conversas.", "tipo": "PRÁTICA", "pratica": "Na próxima conversa difícil, concentre-se em entender, não em responder. Quando a pessoa terminar, reflita de volta o que entendeu: 'Você está dizendo que se sentiu...'. Só então compartilhe sua perspectiva." },
+      { "titulo": "Comunicação não-violenta", "desc": "CNV é uma abordagem que separa observações de julgamentos, sentimentos de interpretações. Ela reduz defesas e abre espaço para conexão real.", "tipo": "PRÁTICA", "pratica": "Substitua 'Você sempre ignora o que falo' por 'Quando você não respondeu, me senti invisível — preciso sentir que sou ouvido/a'. A estrutura é: observação + sentimento + necessidade + pedido." },
+      { "titulo": "Relacionamentos que custam mais do que nutrem", "desc": "Nem todo distanciamento é abandono — alguns são saúde. Reconhecer padrões que drenam consistentemente é um ato de autoconhecimento, não egoísmo.", "tipo": "PERSPECTIVA", "pratica": "Pergunte-se: depois de estar com essa pessoa, me sinto melhor ou pior? Respostas honestas revelam muito sobre a qualidade dos seus vínculos — e sobre o que você quer cultivar." },
+      { "titulo": "Sentimentos são passageiros", "desc": "Haemin Sunim compara sentimentos a nuvens: eles passam. O problema começa quando os internalizamos como identidade — 'estou com raiva' vira 'sou uma pessoa raivosa'.", "tipo": "PERSPECTIVA", "pratica": "Na próxima vez que uma emoção forte surgir num conflito, observe onde ela está no corpo. No peito? Na garganta? Não analise — apenas note. Sentimentos que são observados perdem força. A conversa pode esperar três minutos." }
+    ]
+  },
+
+  "afirmacoes": {
+    "ansioso": [
+      {
+        "frase": "Este momento de ansiedade vai passar. Você já atravessou coisas difíceis antes — e tem mais do que precisa para atravessar esta também.",
+        "meditacao": "**Encontre uma posição confortável** e feche os olhos com suavidade.\n\nColoque uma mão no peito e a outra no abdômen. O médico Andrew Weil ensina: **inspire pelo nariz** contando até 4 — sinta o abdômen se expandir, não o peito. Segure por 2 segundos. **Expire pela boca** contando até 6, devagar.\n\nRepita três vezes.\n\nA cada inspiração, imagine uma cor suave entrando pelo corpo. A cada expiração, visualize a tensão saindo, como névoa se dissipando.\n\n**Diga mentalmente:** 'Estou seguro agora. Este momento vai passar.'\n\nFique aqui por mais algumas respirações. Quando estiver pronto, abra os olhos devagar."
+      },
+      {
+        "frase": "Sua ansiedade está tentando te proteger. Você pode reconhecer esse cuidado e, ainda assim, escolher a calma.",
+        "meditacao": "**Sente-se com a coluna ereta**, mas sem rigidez.\n\nJon Kabat-Zinn, criador do MBSR, propõe: **observe a respiração** por alguns segundos sem tentar mudá-la. Ela está agitada? Superficial? Apenas note, sem julgamento.\n\nAgora **comece a alongá-la com cuidado.** Inspire pelo nariz em 4 tempos. Expire pela boca em 8 — o dobro da entrada ativa o sistema nervoso parassimpático, produzindo calma de forma fisiológica.\n\nA cada expiração, **libere conscientemente os ombros**, o rosto, as mãos.\n\n**Diga para si mesmo:** 'Não preciso resolver tudo agora. Estou bem neste momento.'\n\nContinue por 2 a 3 minutos, no seu ritmo."
+      },
+      {
+        "frase": "Você não precisa resolver a ansiedade — só precisa não se perder dentro dela. Observe de fora e ela perde força.",
+        "meditacao": "**Sente-se confortavelmente** e feche os olhos.\n\nO psicólogo Ethan Kross descreve a mente ansiosa como uma lente com zoom ativado: tudo parece grande, urgente, insolúvel. O que ajuda não é forçar a calma, mas **recuar um passo**.\n\nResponda mentalmente usando seu nome: '[seu nome], o que está acontecendo com você agora?' Essa mudança de perspectiva ativa o mesmo distanciamento que usamos quando aconselhamos um amigo — e que raramente usamos conosco.\n\nA cada expiração, **imagine recuar um passo da cena.** Você ainda vê tudo, mas de fora, não no meio.\n\n**Diga com calma:** 'Posso observar sem ser tragado. Esse momento vai passar.'\n\nFique aqui por dois ou três minutos antes de abrir os olhos."
+      }
+    ],
+    "triste": [
+      {
+        "frase": "Tristeza é uma emoção válida. Você não precisa se apressar para sair dela — cuide de si com o mesmo carinho que daria a alguém que você ama.",
+        "meditacao": "**Deite ou sente-se** em algum lugar onde se sinta seguro.\n\nA pesquisadora Kristin Neff ensina uma prática central de autocompaixão: coloque as mãos sobre o coração. Sinta o calor das suas próprias mãos. **Respire suavemente**, sem pressa.\n\nA cada inspiração, imagine que você recebe cuidado — de alguém que te ama, de uma memória boa, ou só da sua própria presença consigo mesmo.\n\nA cada expiração, **permita que a tristeza exista** sem tentar empurrá-la para longe. Ela tem lugar aqui.\n\n**Repita com gentileza:** 'Me permito sentir. Me permito ser cuidado. Isso vai passar no seu tempo.'\n\nFique aqui o tempo que precisar."
+      },
+      {
+        "frase": "Você não precisa estar bem o tempo todo. Hoje, apenas existir já é o suficiente.",
+        "meditacao": "**Encontre um lugar tranquilo** e feche os olhos.\n\n**Respire naturalmente** por alguns momentos. Sem forçar nada.\n\nThich Nhat Hanh ensina a prática de observar sem seguir: imagine que você está à beira de um rio calmo. Seus pensamentos e sentimentos são folhas passando na correnteza — você os vê, mas não precisa pegá-los.\n\nSe a tristeza aparecer como sensação no corpo, **observe onde ela está** — no peito, na garganta, nos olhos. Sem julgamento. Só presença.\n\n**Diga com gentileza:** 'Estou aqui comigo. Me dou permissão para sentir e, ao mesmo tempo, para me cuidar.'\n\nAo abrir os olhos, beba um copo d'água. É um gesto pequeno — e é suficiente."
+      },
+      {
+        "frase": "Sentir a dor não significa estar quebrando. Significa que algo importou. Você pode honrar isso sem ser destruído por isso.",
+        "meditacao": "**Sente-se ou deite-se** com conforto e feche os olhos.\n\nHaemin Sunim escreve que sentimentos são como nuvens: eles nascem de condições além do seu controle e se dissipam sozinhos — desde que você não os interne como parte da sua identidade.\n\n**Respire com naturalidade** por um minuto. Só observe.\n\nSe a tristeza aparecer, **nomeie-a em voz baixa:** 'aí está tristeza', 'aí está saudade', 'aí está dor'. Nomear cria distância. Você deixa de ser a emoção e passa a ser quem a observa.\n\nO monge ensina: você não é seus sentimentos nem a história que a mente conta para explicá-los. Você é o silêncio que percebe tudo isso emergindo e passando.\n\n**Diga com cuidado:** 'Posso sentir isso sem ser levado por isso. Vai passar no seu tempo.'\n\nFique aqui o tempo que precisar antes de abrir os olhos."
+      }
+    ],
+    "sobrecarregado": [
+      {
+        "frase": "Você não precisa fazer tudo de uma vez. Respire. Escolha uma coisa só. Você é mais capaz do que a sobrecarga deixa você ver.",
+        "meditacao": "**Pare o que está fazendo** e sente-se por um momento.\n\nFeche os olhos. **Inspire fundo** e, ao expirar, libere a tensão nos ombros — eles provavelmente subiram sem que você percebesse.\n\nUse a respiração em caixa, técnica adotada pelos Navy SEALs para regular o sistema nervoso em situações de alta pressão: **inspire em 4 tempos, segure por 4, expire em 4, segure por 4.** Repita três vezes.\n\nAgora imagine que você coloca todas as suas tarefas em uma caixa ao lado. Elas continuam existindo — mas por este momento, você não precisa carregá-las.\n\n**Pergunte a si mesmo com calma:** 'O que é a única coisa mais importante agora?'\n\nAbra os olhos e comece só por ela."
+      },
+      {
+        "frase": "Você não precisa carregar tudo ao mesmo tempo. Escolha uma coisa agora — a outra fica para depois.",
+        "meditacao": "**Pare o que está fazendo** e sente-se por um momento.\n\nA psicóloga Susan David chama de 'pontos de escolha' os pequenos momentos do dia em que decidimos o que fazer a seguir. Em estados de sobrecarga, esses pontos somem — parece que tudo é urgente ao mesmo tempo.\n\n**Inspire fundo** e, ao expirar, solte os ombros.\n\nImagine que você coloca todas as tarefas dentro de uma caixa. Elas não somem — você só as tira dos braços por este momento.\n\nAgora pergunte: **'O que é a única coisa mais útil que posso fazer agora?'** Não a mais importante de todas, a mais útil neste momento.\n\n**Respire mais uma vez** e diga: 'Farei uma coisa de cada vez. Isso é suficiente.'\n\nAbra os olhos e comece."
+      }
+    ],
+    "bem": [
+      {
+        "frase": "Que bom que você está bem. Este é um momento valioso — para descansar dentro dele, sem pressa de ir embora.",
+        "meditacao": "**Sente-se confortavelmente** e sorria levemente. O pesquisador Paul Ekman mostrou que expressões faciais influenciam o estado emocional — o corpo e a mente se comunicam nos dois sentidos.\n\n**Respire com calma** e traga à mente três coisas pelas quais você é grato hoje. Robert Emmons, que pesquisa gratidão há décadas na Universidade da Califórnia, mostra que quanto mais específica a gratidão, maior o efeito sobre o bem-estar. Um café bom conta tanto quanto uma conquista importante.\n\nPara cada uma, **sinta a gratidão no corpo** — não só como pensamento. Aquecimento no peito? Leveza nos ombros?\n\n**Diga para si mesmo:** 'Mereço este bem-estar. Vou cuidar dele.'\n\nCarregue essa leveza pelo resto do dia."
+      },
+      {
+        "frase": "Momentos de bem-estar merecem atenção. Esteja completamente presente neste — você merece senti-lo por inteiro.",
+        "meditacao": "**Feche os olhos** e respire com naturalidade.\n\nFaça o escaneamento corporal que Jon Kabat-Zinn descreve como prática central do MBSR: **percorra o corpo da cabeça aos pés**, sem pressa. Onde há leveza? Onde há conforto? Fique um instante em cada área que estiver bem.\n\nTraga à mente **uma pessoa que você ama.** Veja o rosto dela. Sinta o carinho.\n\nO monge Thich Nhat Hanh ensina a expandir esse sentimento em ondas — para amigos, para pessoas que você nem conhece, de volta para você mesmo.\n\n**Inspire:** 'Estou bem.' **Expire:** 'Desejo que todos estejam bem.'\n\nRepita cinco vezes. Abra os olhos com cuidado."
+      }
+    ],
+    "energizado": [
+      {
+        "frase": "Você está com energia. Use esse momento para ir em direção ao que importa para você — esta é a versão de você que consegue.",
+        "meditacao": "**Fique de pé**, se possível.\n\n**Respire fundo**, expandindo o peito. Inspire em 4 tempos, expire em 4. Sinta o ar preenchendo os pulmões por completo.\n\nO psicólogo Mihaly Csikszentmihalyi descreve o estado de fluxo como aquele em que toda a energia se dirige para uma única coisa, e o tempo some. Traga isso para este momento: pense em **uma intenção clara para hoje** — algo específico que você quer fazer ou uma qualidade que quer expressar.\n\n**Diga com convicção:** 'Tenho energia e clareza. Vou usar isso bem.'\n\nAbra os olhos e vá."
+      }
+    ],
+    "confuso": [
+      {
+        "frase": "Não saber o que sentir também é válido. A confusão muitas vezes vem antes da clareza — você está processando algo que ainda não tem nome.",
+        "meditacao": "**Sente-se** e feche os olhos.\n\nRespire fundo três vezes, **sem tentar entender nada agora.**\n\nHaemin Sunim escreve que quando a mente está agitada, não tente controlá-la — apenas observe. Imagine a mente como um lago depois da chuva. A água está turva não por falta de profundidade, mas porque ainda está se acomodando. Com quietude, ela se clareia.\n\nSe pensamentos surgirem, **nomeie-os suavemente:** 'aí está confusão', 'aí está dúvida', 'aí está cansaço'. Nomear reduz a intensidade — funciona para qualquer emoção.\n\n**Diga com gentileza:** 'Não preciso de todas as respostas agora. A clareza chega quando estou presente.'\n\nFique aqui por 2 minutos antes de abrir os olhos."
+      },
+      {
+        "frase": "Confusão é o começo da descoberta. Algo em você está mudando, reorganizando. Você pode confiar nesse processo.",
+        "meditacao": "**Encontre um lugar quieto** e feche os olhos.\n\n**Respire naturalmente** por um minuto. Só observe.\n\nImagine que você está no alto de uma colina, olhando para baixo. Lá embaixo está tudo que parece confuso. Do alto, a visão se abre — não aparecem todas as respostas, mas a distância muda a perspectiva.\n\nViktor Frankl escreve que entre o estímulo e a resposta há um espaço — e é nesse espaço que reside a liberdade. **Não force respostas.** Deixe a mente vagar nessa imagem por alguns minutos.\n\nAntes de abrir os olhos, **pergunte com suavidade:** 'Qual é o próximo passo mais simples?' Confie na primeira resposta que aparecer."
+      },
+      {
+        "frase": "Confusão não é ausência de resposta. É a mente reorganizando algo que ainda não tem nome. Você pode confiar nesse processo.",
+        "meditacao": "**Encontre um lugar quieto** e feche os olhos com suavidade.\n\nSusan David, pesquisadora de Harvard, escreve que emoções difíceis carregam informação — não são obstáculos, são dados. A confusão costuma aparecer antes de uma mudança real.\n\n**Respire com naturalidade** por um minuto. Sem forçar clareza.\n\nPergunte a si mesmo: 'O que essa confusão está tentando me mostrar?' Não exija resposta. Só pergunte e observe o que aparece — uma imagem, uma palavra, uma sensação no corpo.\n\nHaemin Sunim escreve que a sabedoria não precisa ser adquirida: ela surge quando desaceleramos e percebemos o que já está aqui.\n\n**Diga com gentileza:** 'Não preciso de todas as respostas agora. Posso avançar com o que sei.'\n\nAbra os olhos devagar."
+      }
+    ]
+  },
+
+  "indicacoes": {
+    "livros": {
+      "ansioso": [
+        {
+          "titulo": "O Poder do Agora",
+          "autor": "Eckhart Tolle",
+          "descricao": "Um guia para libertar a mente da espiral de pensamentos que alimenta a ansiedade. Tolle ensina que o presente é o único lugar onde a paz realmente existe — e como chegar lá.",
+          "imagem": "assets/img/indicacoes/livro-poder-do-agora.webp"
+        },
+        {
+          "titulo": "A Coragem de Ser Imperfeito",
+          "autor": "Brené Brown",
+          "descricao": "Pesquisadora mostra como a autoaceitação e a vulnerabilidade são o caminho para sair do ciclo de ansiedade e perfeccionismo que nos exaure.",
+          "imagem": "assets/img/indicacoes/livro-coragem-de-ser-imperfeito.webp"
+        },
+        {
+          "titulo": "Ansiedade — Como Enfrentar o Mal do Século",
+          "autor": "Augusto Cury",
+          "descricao": "Uma análise acessível dos mecanismos da ansiedade moderna e ferramentas práticas para recuperar a calma sem precisar eliminar o estresse.",
+          "imagem": "assets/img/indicacoes/livro-ansiedade-cury.webp"
+        },
+        {
+          "titulo": "A Voz na Sua Cabeça",
+          "autor": "Ethan Kross",
+          "descricao": "O neurocientista da Universidade de Michigan explica como o diálogo interno vira um loop de ansiedade — e apresenta técnicas com base científica para silenciar o falatório mental e recuperar o equilíbrio.",
+          "imagem": "assets/img/indicacoes/livro-a-voz-na-sua-cabeca.webp"
+        }
+      ],
+      "triste": [
+        {
+          "titulo": "Em Busca de Sentido",
+          "autor": "Viktor Frankl",
+          "descricao": "Relato do psiquiatra que sobreviveu a campos de concentração. Sua descoberta: mesmo diante do insuportável, o ser humano pode encontrar razões para continuar.",
+          "imagem": "assets/img/indicacoes/livro-em-busca-de-sentido.webp"
+        },
+        {
+          "titulo": "Quando Nietzsche Chorou",
+          "autor": "Irvin Yalom",
+          "descricao": "Romance filosófico sobre dois homens em desespero que se ajudam mutuamente. Uma leitura sobre luto, sentido e a coragem de confrontar o vazio.",
+          "imagem": "assets/img/indicacoes/livro-quando-nietzsche-chorou.webp"
+        },
+        {
+          "titulo": "A Redoma de Vidro",
+          "autor": "Sylvia Plath",
+          "descricao": "Romance autobiográfico sobre depressão e recuperação, escrito com uma honestidade rara. Para quem quer se sentir menos sozinho no que sente.",
+          "imagem": "assets/img/indicacoes/livro-redoma-de-vidro.webp"
+        },
+        {
+          "titulo": "Pare de Fazer Drama e Aproveite a Vida",
+          "autor": "Rafael Santandreu",
+          "descricao": "O psicólogo espanhol ensina a distinguir dificuldades reais de interpretações exageradas. Um guia direto para quem quer parar de sofrer mais do que a situação pede.",
+          "imagem": "assets/img/indicacoes/livro-pare-de-fazer-drama.webp"
+        }
+      ],
+      "sobrecarregado": [
+        {
+          "titulo": "Essencialismo",
+          "autor": "Greg McKeown",
+          "descricao": "A disciplina de fazer menos, mas melhor. McKeown explica como identificar o que realmente importa e eliminar o excesso que gera esgotamento.",
+          "imagem": "assets/img/indicacoes/livro-essencialismo.webp"
+        },
+        {
+          "titulo": "Limites",
+          "autor": "Henry Cloud & John Townsend",
+          "descricao": "Como estabelecer fronteiras saudáveis nas relações e recuperar o controle sobre o próprio tempo, energia e escolhas.",
+          "imagem": "assets/img/indicacoes/livro-limites.webp"
+        },
+        {
+          "titulo": "O Poder do Hábito",
+          "autor": "Charles Duhigg",
+          "descricao": "Como pequenas mudanças de hábito podem transformar profundamente a rotina e reduzir o esgotamento crônico — com base em neurociência.",
+          "imagem": "assets/img/indicacoes/livro-poder-do-habito.webp"
+        },
+        {
+          "titulo": "Agilidade Emocional",
+          "autor": "Susan David",
+          "descricao": "A psicóloga de Harvard mostra como parar de lutar contra pensamentos e emoções difíceis — e usá-los como informação para tomar decisões mais alinhadas com o que você realmente valoriza.",
+          "imagem": "assets/img/indicacoes/livro-agilidade-emocional.webp"
+        }
+      ],
+      "bem": [
+        {
+          "titulo": "O Livro da Alegria",
+          "autor": "Dalai Lama & Desmond Tutu",
+          "descricao": "Duas figuras espirituais que enfrentaram perdas e perseguição conversam sobre alegria duradoura. Um livro para aprofundar e nutrir o bem-estar que você sente.",
+          "imagem": "assets/img/indicacoes/livro-livro-da-alegria.webp"
+        },
+        {
+          "titulo": "Fluir",
+          "autor": "Mihaly Csikszentmihalyi",
+          "descricao": "O psicólogo explica a ciência do estado de fluxo — aquele momento em que você está tão absorto numa atividade que o tempo para. Um guia para cultivar mais desses momentos.",
+          "imagem": "assets/img/indicacoes/livro-fluir.webp"
+        },
+        {
+          "titulo": "Alegria",
+          "autor": "Thich Nhat Hanh",
+          "descricao": "Práticas e reflexões do monge budista sobre como a alegria não depende de circunstâncias externas — ela pode ser cultivada em qualquer momento, inclusive agora.",
+          "imagem": "assets/img/indicacoes/livro-alegria-thich.webp"
+        }
+      ],
+      "energizado": [
+        {
+          "titulo": "Mindset — A Nova Psicologia do Sucesso",
+          "autor": "Carol Dweck",
+          "descricao": "Como a mentalidade de crescimento transforma a forma como você enfrenta desafios. Um livro para quem quer canalizar energia em direção ao que realmente desenvolve.",
+          "imagem": "assets/img/indicacoes/livro-mindset.webp"
+        },
+        {
+          "titulo": "Os 7 Hábitos das Pessoas Altamente Eficazes",
+          "autor": "Stephen Covey",
+          "descricao": "Princípios atemporais que ajudam a transformar energia e intenção em ação com propósito real — não apenas em produtividade.",
+          "imagem": "assets/img/indicacoes/livro-7-habitos.webp"
+        },
+        {
+          "titulo": "Você É o Placebo",
+          "autor": "Joe Dispenza",
+          "descricao": "Ciência e neurociência se encontram para mostrar como pensamentos e emoções moldam o corpo e a realidade. Para usar sua energia com mais consciência.",
+          "imagem": "assets/img/indicacoes/livro-voce-e-o-placebo.webp"
+        }
+      ],
+      "confuso": [
+        {
+          "titulo": "Sidarta",
+          "autor": "Hermann Hesse",
+          "descricao": "A jornada de um jovem que abandona tudo para descobrir o que é verdadeiro. Um clássico sobre autoconhecimento e encontrar o próprio caminho sem mapa.",
+          "imagem": "assets/img/indicacoes/livro-sidarta.webp"
+        },
+        {
+          "titulo": "O Alquimista",
+          "autor": "Paulo Coelho",
+          "descricao": "A história de um pastor que aprende a ouvir o coração e a reconhecer sinais no caminho. Para quem está em busca de direção quando tudo parece nebuloso.",
+          "imagem": "assets/img/indicacoes/livro-o-alquimista.webp"
+        },
+        {
+          "titulo": "Quem Sou Eu e Se Sim, Quantos?",
+          "autor": "Richard David Precht",
+          "descricao": "O filósofo explora as grandes questões da identidade humana de forma acessível e instigante. Para quem se sente perdido e quer entender melhor quem é.",
+          "imagem": "assets/img/indicacoes/livro-quem-sou-eu.webp"
+        },
+        {
+          "titulo": "As Coisas Que Você Só Vê Quando Desacelera",
+          "autor": "Haemin Sunim",
+          "descricao": "O monge zen-budista e professor universitário escreve sobre atenção, descanso e a arte de viver em ritmo mais humano. Para quem está perdido e precisa de silêncio antes de clareza.",
+          "imagem": "assets/img/indicacoes/livro-as-coisas-que-voce-so-ve.webp"
+        }
+      ]
+    },
+    "filmes": {
+      "ansioso": [
+        {
+          "titulo": "Tudo em Todo o Lugar ao Mesmo Tempo",
+          "ano": "2022",
+          "descricao": "Uma mãe sobrecarregada atravessa universos paralelos e aprende que o amor e a presença são a resposta para o caos e a sobrecarga mental.",
+          "imagem": "assets/img/indicacoes/filme-tudo-em-todo-lugar.webp"
+        },
+        {
+          "titulo": "A Teoria de Tudo",
+          "ano": "2014",
+          "descricao": "A história de Stephen Hawking e sua determinação diante de limitações físicas progressivas. Um filme sobre encontrar propósito mesmo quando o futuro é incerto.",
+          "imagem": "assets/img/indicacoes/filme-a-teoria-de-tudo.webp"
+        },
+        {
+          "titulo": "Ela",
+          "ano": "2013",
+          "descricao": "Um homem solitário se apaixona por uma IA num futuro próximo. Uma reflexão delicada sobre solidão, conexão e a ansiedade de não saber ser apenas você mesmo.",
+          "imagem": "assets/img/indicacoes/filme-ela.webp"
+        }
+      ],
+      "triste": [
+        {
+          "titulo": "Soul",
+          "ano": "2020",
+          "descricao": "Um músico questiona o significado da vida após um acidente. Profundo e necessário — sobre propósito, presença e o valor de simplesmente existir sem grandes conquistas.",
+          "imagem": "assets/img/indicacoes/filme-soul.webp"
+        },
+        {
+          "titulo": "Manchester à Beira-Mar",
+          "ano": "2016",
+          "descricao": "Um retrato honesto do luto sem sentimentalismo: como a perda muda quem somos e como, às vezes, seguir em frente não é possível — e tudo bem assim.",
+          "imagem": "assets/img/indicacoes/filme-manchester-a-beira-mar.webp"
+        },
+        {
+          "titulo": "A Vida é Bela",
+          "ano": "1997",
+          "descricao": "Um pai usa o amor e a imaginação para proteger o filho do horror da guerra. Um filme sobre a resiliência do espírito humano diante do insuportável.",
+          "imagem": "assets/img/indicacoes/filme-a-vida-e-bela.webp"
+        }
+      ],
+      "sobrecarregado": [
+        {
+          "titulo": "Clube da Luta",
+          "ano": "1999",
+          "descricao": "Um executivo insone cria um alter ego que questiona o consumismo e a alienação da vida moderna. Radical, mas necessário como espelho do esgotamento contemporâneo.",
+          "imagem": "assets/img/indicacoes/filme-clube-da-luta.webp"
+        },
+        {
+          "titulo": "Into the Wild",
+          "ano": "2007",
+          "descricao": "Um jovem abandona tudo em busca de liberdade radical. Uma reflexão sobre o preço da fuga, o valor das conexões e o que realmente precisamos para viver.",
+          "imagem": "assets/img/indicacoes/filme-into-the-wild.webp"
+        },
+        {
+          "titulo": "O Diabo Veste Prada",
+          "ano": "2006",
+          "descricao": "Uma jovem aprende que sucesso sem identidade e limites leva ao esgotamento. Um filme sobre reconhecer o que não se quer — antes que seja tarde demais.",
+          "imagem": "assets/img/indicacoes/filme-o-diabo-veste-prada.webp"
+        }
+      ],
+      "bem": [
+        {
+          "titulo": "À Procura da Felicidade",
+          "ano": "2006",
+          "descricao": "Baseado em história real, um pai persiste com amor e determinação diante de circunstâncias extremas. Para quando o bem que você sente quer ser nutrido por histórias reais.",
+          "imagem": "assets/img/indicacoes/filme-a-procura-da-felicidade.webp"
+        },
+        {
+          "titulo": "Patch Adams",
+          "ano": "1998",
+          "descricao": "Um médico usa o humor e a compaixão como ferramenta de cura, questionando o que é realmente cuidar do outro. Um filme caloroso sobre o poder da humanidade.",
+          "imagem": "assets/img/indicacoes/filme-patch-adams.webp"
+        },
+        {
+          "titulo": "Comer, Rezar, Amar",
+          "ano": "2010",
+          "descricao": "Uma mulher larga tudo para reconstruir sua relação consigo mesma. Uma jornada sobre autoconhecimento, prazer e o que realmente alimenta quem somos.",
+          "imagem": "assets/img/indicacoes/filme-comer-rezar-amar.webp"
+        }
+      ],
+      "energizado": [
+        {
+          "titulo": "Whiplash",
+          "ano": "2014",
+          "descricao": "A jornada obsessiva de um baterista em busca da excelência. Intenso e provocador — sobre ambição, limite e para onde você quer direcionar sua energia.",
+          "imagem": "assets/img/indicacoes/filme-whiplash.webp"
+        },
+        {
+          "titulo": "O Discurso do Rei",
+          "ano": "2010",
+          "descricao": "O rei da Inglaterra supera uma gagueira severa com a ajuda de um terapeuta incomum. Sobre coragem, vulnerabilidade e o que se pode alcançar com o apoio certo.",
+          "imagem": "assets/img/indicacoes/filme-o-discurso-do-rei.webp"
+        },
+        {
+          "titulo": "Billy Elliot",
+          "ano": "2000",
+          "descricao": "Um menino descobre sua paixão pela dança num ambiente que a rejeita. Sobre identidade, coragem e o poder de seguir o próprio caminho mesmo com obstáculos.",
+          "imagem": "assets/img/indicacoes/filme-billy-elliot.webp"
+        }
+      ],
+      "confuso": [
+        {
+          "titulo": "Good Will Hunting",
+          "ano": "1997",
+          "descricao": "Um jovem prodígio resiste ao seu próprio potencial até que a terapia o ajuda a enfrentar o que realmente o bloqueia. Um clássico sobre autoconhecimento e cura.",
+          "imagem": "assets/img/indicacoes/filme-good-will-hunting.webp"
+        },
+        {
+          "titulo": "O Náufrago",
+          "ano": "2000",
+          "descricao": "Um homem isolado numa ilha descobre o que realmente importa quando despojado de tudo. Um filme sobre identidade, essência e o que somos além do que fazemos.",
+          "imagem": "assets/img/indicacoes/filme-o-naufrago.webp"
+        },
+        {
+          "titulo": "Labirinto do Fauno",
+          "ano": "2006",
+          "descricao": "Em tempos de guerra, uma menina encontra refúgio num mundo fantástico. Uma metáfora poderosa sobre criar sentido e identidade em meio ao caos externo.",
+          "imagem": "assets/img/indicacoes/filme-labirinto-do-fauno.webp"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Terapia com Valor Social em Curitiba — clínicas-escola e serviços universitários de psicologia acessível." />
+  <title>Terapia com Valor Social | Saúde Mental Em Foco</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Young+Serif&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/buscarajuda.css">
+
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/tokens.css" />
+
+  
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="page-header">
+    <a href="index.html" class="back-link">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+      Voltar
+    </a>
+    <span class="city-badge">Curitiba – PR</span>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="sideMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- MENU LATERAL -->
+  <div class="menu-overlay" id="menuOverlay" aria-hidden="true"></div>
+  <aside class="side-menu" id="sideMenu" role="dialog" aria-modal="true" aria-label="Navegação">
+    <div class="side-menu__top">
+      <span class="side-menu__label">Navegação</span>
+      <button class="side-menu__close" id="menuClose" aria-label="Fechar menu">&#x2715;</button>
+    </div>
+    <nav class="side-menu__nav">
+      <a href="index.html" class="side-menu__item">
+        <span class="side-menu__icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </span>
+        <span class="side-menu__text"><strong>Home</strong><small>Sobre o projeto</small></span>
+      </a>
+      <a href="buscarajuda.html" class="side-menu__item is-active">
+        <span class="side-menu__icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.1 3 5.5l7 7Z"/></svg>
+        </span>
+        <span class="side-menu__text"><strong>Buscar Ajuda</strong><small>Terapia com valor social</small></span>
+      </a>
+      <a href="arteterapia.html" class="side-menu__item">
+        <span class="side-menu__icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4c0 1.5-.8 2.8-2 3.5V12l2 2-2 2v1.5A4 4 0 0 1 12 22a4 4 0 0 1-2-7.5V16l-2-2 2-2V9.5A4 4 0 0 1 8 6a4 4 0 0 1 4-4Z"/></svg>
+        </span>
+        <span class="side-menu__text"><strong>Arteterapia</strong><small>Expressão criativa</small></span>
+      </a>
+      <a href="indicacoes.html" class="side-menu__item">
+        <span class="side-menu__icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </span>
+        <span class="side-menu__text"><strong>Indicações</strong><small>Livros e filmes</small></span>
+      </a>
+      <a href="index.html" class="side-menu__item">
+        <span class="side-menu__icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        </span>
+        <span class="side-menu__text"><strong>Contato</strong><small>Fale conosco</small></span>
+      </a>
+    </nav>
+    <p class="side-menu__footer">Saúde Mental Em Foco é um projeto em construção, feito com intenção real.</p>
+  </aside>
+
+  <!-- HERO -->
+  <div class="page-hero">
+    <h1 class="page-hero__title">
+      Terapia com
+      <em>Valor Social</em>
+    </h1>
+    <p class="page-hero__desc">
+      Listamos clínicas-escola e serviços universitários que oferecem atendimento psicológico acessível em Curitiba. Todos os serviços são conduzidos por estudantes supervisionados por profissionais qualificados.
+    </p>
+  </div>
+
+  <!-- FILTRO -->
+  <div class="filter-bar">
+    <span class="filter-bar__label">Filtrar por público:</span>
+    <div class="filter-bar__pills" role="group" aria-label="Filtrar clínicas por público atendido">
+      <button class="filter-pill is-active" data-filtro="todos">Todos</button>
+      <button class="filter-pill" data-filtro="criancas">Crianças</button>
+      <button class="filter-pill" data-filtro="adolescentes">Adolescentes</button>
+      <button class="filter-pill" data-filtro="adultos">Adultos</button>
+      <button class="filter-pill" data-filtro="idosos">Idosos</button>
+      <button class="filter-pill" data-filtro="familias">Famílias</button>
+    </div>
+  </div>
+
+  <!-- GRID DE CLÍNICAS -->
+  <div class="clinicas" id="clinicasGrid">
+
+    <!-- Psicologia UFPR -->
+    <div class="clinica-card" data-publico="criancas adolescentes adultos idosos">
+      <div class="clinica-card__top">
+        <span class="clinica-card__categoria">Clínica Universitária</span>
+        <span class="clinica-card__avatar" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        </span>
+      </div>
+      <div>
+        <h2 class="clinica-card__nome">Psicologia UFPR</h2>
+        <p class="clinica-card__sub">Centro de Psicologia Aplicada</p>
+      </div>
+      <div class="clinica-card__contatos">
+        <span class="clinica-card__contato">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 5.55 5.55l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          (41) 3310-2614
+        </span>
+        <span class="clinica-card__contato">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          centrodepsicologia@ufpr.br
+        </span>
+        <span class="clinica-card__contato">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Praça Santos Andrade, 50 – Prédio Histórico, 1° andar, sala 112
+        </span>
+      </div>
+      <div>
+        <p class="clinica-card__section-label">Público atendido</p>
+        <div class="clinica-card__tags">
+          <span class="ctag">Crianças</span>
+          <span class="ctag">Adolescentes</span>
+          <span class="ctag">Adultos</span>
+          <span class="ctag">Idosos</span>
+        </div>
+      </div>
+      <p class="clinica-card__nota">Atendimento preferencial para famílias de baixa renda e/ou com encaminhamento.</p>
+      <a href="https://www.psicologia.ufpr.br" target="_blank" rel="noopener" class="clinica-card__btn">
+        Saiba mais
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+      </a>
+    </div>
+
+    <!-- PUCPR -->
+    <div class="clinica-card" data-publico="criancas adolescentes adultos idosos familias">
+      <div class="clinica-card__top">
+        <span class="clinica-card__categoria">Clínica Universitária</span>
+        <span class="clinica-card__avatar" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        </span>
+      </div>
+      <div>
+        <h2 class="clinica-card__nome">PUCPR</h2>
+        <p class="clinica-card__sub">Núcleo de Práticas em Psicologia</p>
+      </div>
+      <div class="clinica-card__contatos">
+        <span class="clinica-card__contato">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 5.55 5.55l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          (41) 3271-1663 &nbsp;·&nbsp; (41) 99661-6452 WhatsApp
+        </span>
+        <span class="clinica-card__contato">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          psiclín@pucpr.br
+        </span>
+        <span class="clinica-card__contato">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Rua Rockefeller, 1450 – Rebouças, Curitiba – PR, Pavilhão Pereira Lemos
+        </span>
+      </div>
+      <div>
+        <p class="clinica-card__section-label">Público atendido</p>
+        <div class="clinica-card__tags">
+          <span class="ctag">Crianças</span>
+          <span class="ctag">Adolescentes</span>
+          <span class="ctag">Adultos</span>
+          <span class="ctag">Idosos</span>
+          <span class="ctag">Famílias</span>
+        </div>
+      </div>
+      <p class="clinica-card__nota">Inclui orientação profissional para pessoas em transição de carreira.</p>
+      <a href="https://www.pucpr.br" target="_blank" rel="noopener" class="clinica-card__btn">
+        Saiba mais
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+      </a>
+    </div>
+
+    <!-- Universidade Tuiuti -->
+    <div class="clinica-card" data-publico="adolescentes adultos familias">
+      <div class="clinica-card__top">
+        <span class="clinica-card__categoria">Clínica Universitária</span>
+        <span class="clinica-card__avatar" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        </span>
+      </div>
+      <div>
+        <h2 class="clinica-card__nome">Universidade Tuiuti</h2>
+        <p class="clinica-card__sub">Clínica-Escola e Serviço de Psicologia</p>
+      </div>
+      <div class="clinica-card__contatos">
+        <span class="clinica-card__contato">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 5.55 5.55l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          (41) 3331-7836 / 3331-7846
+        </span>
+        <span class="clinica-card__contato">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          Responsável: Luiz Henrique Ramos
+        </span>
+        <span class="clinica-card__contato">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Rua Padre Ladislau Kula, 595 – Campus Barigui
+        </span>
+      </div>
+      <div>
+        <p class="clinica-card__section-label">Especialidades</p>
+        <div class="clinica-card__tags">
+          <span class="ctag ctag--espec">Orientação Profissional</span>
+          <span class="ctag ctag--espec">Acompanhamento Terapêutico</span>
+          <span class="ctag ctag--espec">Psicoterapia em Sexualidade</span>
+          <span class="ctag ctag--espec">Transtornos Alimentares</span>
+        </div>
+      </div>
+      <div>
+        <p class="clinica-card__section-label">Público atendido</p>
+        <div class="clinica-card__tags">
+          <span class="ctag">Adolescentes</span>
+          <span class="ctag">Adultos</span>
+          <span class="ctag">Famílias</span>
+        </div>
+      </div>
+      <a href="https://www.utp.br" target="_blank" rel="noopener" class="clinica-card__btn">
+        Saiba mais
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+      </a>
+    </div>
+
+    <!-- PsicoFAE -->
+    <div class="clinica-card" data-publico="criancas adolescentes adultos idosos familias">
+      <div class="clinica-card__top">
+        <span class="clinica-card__categoria">Serviço-Escola</span>
+        <span class="clinica-card__avatar" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        </span>
+      </div>
+      <div>
+        <h2 class="clinica-card__nome">PsicoFAE</h2>
+        <p class="clinica-card__sub">Serviço-escola de Psicologia</p>
+      </div>
+      <div class="clinica-card__contatos">
+        <span class="clinica-card__contato">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 5.55 5.55l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          (41) 2105-4826 / 2105-4815
+        </span>
+        <span class="clinica-card__contato">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          psicofae@fae.edu
+        </span>
+        <span class="clinica-card__contato">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Rua 24 de Maio, 135 – Centro, Curitiba-PR <em style="opacity:.6">(próximo à Praça Rui Barbosa)</em>
+        </span>
+      </div>
+      <div>
+        <p class="clinica-card__section-label">Modalidades disponíveis</p>
+        <div class="clinica-card__tags">
+          <span class="ctag ctag--modal">Individual</span>
+          <span class="ctag ctag--modal">Em grupos</span>
+          <span class="ctag ctag--modal">Casais</span>
+          <span class="ctag ctag--modal">Familiar</span>
+        </div>
+      </div>
+      <div>
+        <p class="clinica-card__section-label">Público atendido</p>
+        <div class="clinica-card__tags">
+          <span class="ctag">Crianças</span>
+          <span class="ctag">Adolescentes</span>
+          <span class="ctag">Adultos</span>
+          <span class="ctag">Idosos</span>
+          <span class="ctag">Famílias</span>
+        </div>
+      </div>
+      <a href="https://www.fae.edu" target="_blank" rel="noopener" class="clinica-card__btn">
+        Saiba mais
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+      </a>
+    </div>
+
+    <!-- CVV — card destaque (largura total) -->
+    <div class="cvv-card" data-publico="todos criancas adolescentes adultos idosos familias">
+
+      <!-- Visual: círculos concêntricos + coração -->
+      <div class="cvv-card__visual" aria-hidden="true">
+        <svg viewBox="0 0 110 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="55" cy="55" r="52" stroke="rgba(196,160,32,0.35)" stroke-width="1.5"/>
+          <circle cx="55" cy="55" r="40" fill="rgba(196,160,32,0.12)" stroke="rgba(196,160,32,0.5)" stroke-width="1.5"/>
+        </svg>
+        <svg class="cvv-card__visual-heart" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+        </svg>
+      </div>
+
+      <!-- Conteúdo -->
+      <div class="cvv-card__body">
+        <span class="cvv-badge">Apoio emocional gratuito</span>
+        <h2 class="cvv-card__title">CVV — Centro de Valorização da Vida</h2>
+        <p class="cvv-card__desc">
+          O CVV oferece apoio emocional e prevenção do suicídio de forma voluntária, sigilosa e gratuita, 24 horas por dia, 7 dias por semana.
+        </p>
+        <div class="cvv-card__contatos">
+          <span class="cvv-card__contato">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 5.55 5.55l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <strong style="color:rgba(255,255,255,0.8)">188</strong> — Ligação gratuita
+          </span>
+          <span class="cvv-card__contato">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Chat pelo site cvv.org.br
+          </span>
+          <span class="cvv-card__contato">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            E-mail pelo site cvv.org.br
+          </span>
+        </div>
+        <div class="cvv-card__btns">
+          <a href="https://cvv.org.br" target="_blank" rel="noopener" class="cvv-btn">
+            Acessar o CVV
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+          <a href="https://cvv.org.br/chat" target="_blank" rel="noopener" class="cvv-btn">
+            Chat online CVV
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+  </div><!-- /clinicas -->
+
+  <script>
+    const pills = document.querySelectorAll('.filter-pill');
+    const cards = document.querySelectorAll('.clinica-card');
+
+    pills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        pills.forEach(p => p.classList.remove('is-active'));
+        pill.classList.add('is-active');
+
+        const filtro = pill.dataset.filtro;
+        cards.forEach(card => {
+          if (filtro === 'todos') {
+            card.classList.remove('is-hidden');
+          } else {
+            const publico = card.dataset.publico || '';
+            card.classList.toggle('is-hidden', !publico.includes(filtro));
+          }
+        });
+      });
+    });
+  </script>
+
+  <script src="js/menu.js"></script>
+</body>
+</html>

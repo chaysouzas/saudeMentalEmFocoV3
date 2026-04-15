@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Arteterapia — expressão criativa como caminho para o autoconhecimento e bem-estar emocional." />
+  <title>Arteterapia · Saúde Mental Em Foco</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Young+Serif&display=swap" rel="stylesheet" />
+  
+  <link rel="stylesheet" href="css/arteterapia.css" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/tokens.css" />
+
+  <style>
+    /* ── BASE ───────────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      font-family: var(--font-corpo);
+      color: var(--texto);
+      background: var(--fundo);
+      line-height: 1.6;
+    }
+
+    img { max-width: 100%; display: block; }
+    a   { color: inherit; text-decoration: none; }
+
+    .container {
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: clamp(1.25rem, 5vw, 3rem);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.28rem 0.9rem;
+      border-radius: var(--r-full);
+    }
+
+    .badge--verde {
+      background: rgba(255,255,255,0.18);
+      color: #fff;
+    }
+
+    .badge--light {
+      background: rgba(80,151,83,0.12);
+      color: var(--verde-floresta);
+    }
+
+    .badge--lavanda {
+      background: rgba(189,146,191,0.18);
+      color: #6b3a7a;
+    }
+
+    .badge--terra {
+      background: rgba(219,170,166,0.25);
+      color: #8b3a2a;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.72rem 1.5rem;
+      border-radius: var(--r-full);
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.2s, filter 0.2s, background 0.2s;
+    }
+
+    .btn:hover { transform: translateY(-2px); }
+
+    .btn--white {
+      background: #fff;
+      color: var(--verde-floresta);
+    }
+
+    .btn--white:hover { filter: brightness(0.96); }
+
+    .btn--outline-white {
+      background: transparent;
+      border: 1.5px solid rgba(255,255,255,0.55);
+      color: #fff;
+    }
+
+    .btn--outline-white:hover { background: rgba(255,255,255,0.08); }
+
+    .btn--green {
+      background: var(--verde-floresta);
+      color: #fff;
+    }
+
+    .btn--green:hover { filter: brightness(1.1); }
+
+    .btn--outline-green {
+      background: transparent;
+      border: 1.5px solid rgba(80,151,83,0.4);
+      color: var(--verde-floresta);
+    }
+
+    .btn--outline-green:hover { background: rgba(80,151,83,0.06); }
+
+    /* ── HEADER (topo de retorno) ───────────────────────────── */
+    .arte-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(254,252,248,0.90);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--borda);
+      height: 56px;
+      display: flex;
+      align-items: center;
+    }
+
+    .arte-header__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+    }
+
+    .arte-header__back {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--texto-suave);
+      transition: color 0.2s;
+    }
+
+    .arte-header__back:hover { color: var(--verde-floresta); }
+
+    .arte-header__logo {
+      font-family: var(--font-titulo);
+      font-size: 0.75rem;
+      color: #a08080;
+      text-align: right;
+    }
+
+    .arte-header__logo strong {
+      color: var(--verde-floresta);
+      font-weight: 400;
+    }
+
+    /* ── Hamburger ── */
+    .hamburger {
+      display: flex; flex-direction: column; gap: 5px;
+      padding: 0.45rem; background: none; border: none; cursor: pointer;
+      flex-shrink: 0;
+    }
+    .hamburger span {
+      display: block; width: 22px; height: 2px; border-radius: 999px;
+      background: var(--texto-suave); transition: background 0.2s;
+    }
+    .hamburger:hover span { background: var(--texto); }
+
+    /* ── Overlay ── */
+    .menu-overlay {
+      position: fixed; inset: 0; background: rgba(0,0,0,0.22);
+      z-index: 400; opacity: 0; pointer-events: none; transition: opacity 0.3s;
+    }
+    .menu-overlay.is-open { opacity: 1; pointer-events: all; }
+
+    /* ── Menu lateral ── */
+    .side-menu {
+      position: fixed; inset-block: 0; right: 0; width: 290px;
+      background: #fff; z-index: 500; display: flex; flex-direction: column;
+      padding: 1.5rem; transform: translateX(100%);
+      transition: transform 0.35s cubic-bezier(0.4,0,0.2,1);
+      box-shadow: -4px 0 32px rgba(0,0,0,0.10);
+    }
+    .side-menu.is-open { transform: translateX(0); }
+
+    .side-menu__top {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-bottom: 1.5rem;
+    }
+    .side-menu__label {
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em;
+      text-transform: uppercase; color: #888;
+    }
+    .side-menu__close {
+      width: 32px; height: 32px; border-radius: 999px; background: #f0f0f0;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1rem; color: #666; cursor: pointer; border: none;
+      transition: background 0.2s;
+    }
+    .side-menu__close:hover { background: #e4e4e4; }
+
+    .side-menu__nav { display: flex; flex-direction: column; gap: 0.4rem; flex: 1; }
+
+    .side-menu__item {
+      display: flex; align-items: center; gap: 0.9rem;
+      padding: 0.7rem 0.9rem; border-radius: 0.75rem;
+      transition: background 0.2s; text-decoration: none; color: #1a1a1a;
+    }
+    .side-menu__item:hover { background: #f5f5f5; }
+    .side-menu__item.is-active { background: #A8DCAB; }
+
+    .side-menu__icon {
+      width: 34px; height: 34px; border-radius: 999px;
+      background: rgba(0,0,0,0.06); display: flex; align-items: center;
+      justify-content: center; flex-shrink: 0; color: #666;
+    }
+    .side-menu__item.is-active .side-menu__icon { background: #509753; color: #fff; }
+
+    .side-menu__text strong { display: block; font-size: 0.855rem; font-weight: 600; color: #1a1a1a; }
+    .side-menu__text small  { font-size: 0.72rem; color: #888; }
+
+    .side-menu__footer {
+      font-size: 0.68rem; color: #ccc; line-height: 1.5;
+      padding-top: 1rem; border-top: 1px solid #f0f0f0; margin-top: 0.5rem;
+    }
+
+    /* ═══════════════════════════════════════════════════════
+       SEÇÃO 1 — HERO
+    ═══════════════════════════════════════════════════════ */
+    .hero {
+      background: #2e5c32;
+      overflow: hidden;
+      position: relative;
+      padding-block: 5rem 0;
+    }
+
+    .hero__deco {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    .hero__inner {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: flex-end;
+      gap: 3rem;
+    }
+
+    .hero__content {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      padding-bottom: 5rem;
+    }
+
+    .hero__title {
+      font-family: var(--font-titulo);
+      font-size: clamp(2.4rem, 4.5vw, 3.8rem);
+      font-weight: 400;
+      line-height: 1.08;
+      color: #fff;
+    }
+
+    .hero__title em {
+      display: block;
+      font-style: italic;
+      color: var(--verde-menta);
+    }
+
+    .hero__desc {
+      font-size: 0.95rem;
+      color: rgba(255,255,255,0.72);
+      line-height: 1.85;
+      max-width: 440px;
+    }
+
+    .hero__cta {
+      display: flex;
+      gap: 0.9rem;
+      flex-wrap: wrap;
+    }
+
+    .hero__visual {
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+    }
+
+    .hero__visual img {
+      max-height: 420px;
+      object-fit: contain;
+      filter: drop-shadow(0 12px 32px rgba(0,0,0,0.25));
+    }
+
+    /* ═══════════════════════════════════════════════════════
+       SEÇÃO 2 — DESTAQUE (artigo)
+    ═══════════════════════════════════════════════════════ */
+    .destaque {
+      background: #f9f6f0;
+      padding-block: 5rem;
+    }
+
+    .destaque__inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .destaque__img-wrap {
+      position: relative;
+      border-radius: var(--r-lg);
+      overflow: hidden;
+    }
+
+    .destaque__img-wrap img {
+      width: 100%;
+      height: 420px;
+      object-fit: cover;
+      border-radius: var(--r-lg);
+    }
+
+    .destaque__img-caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.65) 0%, transparent 100%);
+      padding: 2rem 1.5rem 1.2rem;
+      color: rgba(255,255,255,0.75);
+      font-size: 0.72rem;
+    }
+
+    .destaque__content {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .destaque__title {
+      font-family: var(--font-titulo);
+      font-size: clamp(1.6rem, 2.6vw, 2.2rem);
+      font-weight: 400;
+      line-height: 1.2;
+      color: var(--texto);
+    }
+
+    .destaque__desc {
+      font-size: 0.9rem;
+      color: var(--texto-suave);
+      line-height: 1.85;
+    }
+
+    .destaque__quote {
+      border-left: 3px solid var(--verde-floresta);
+      padding: 0.8rem 1.2rem;
+      background: rgba(80,151,83,0.06);
+      border-radius: 0 var(--r-sm) var(--r-sm) 0;
+    }
+
+    .destaque__quote p {
+      font-family: var(--font-titulo);
+      font-style: italic;
+      font-size: 0.95rem;
+      color: var(--texto);
+      line-height: 1.6;
+    }
+
+    .destaque__quote cite {
+      display: block;
+      font-size: 0.75rem;
+      color: var(--texto-suave);
+      margin-top: 0.4rem;
+      font-style: normal;
+    }
+
+    .destaque__cta {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    /* ═══════════════════════════════════════════════════════
+       SEÇÃO 3 — O QUE É ARTETERAPIA?
+    ═══════════════════════════════════════════════════════ */
+    .oque {
+      background: #fff;
+      padding-block: 5rem;
+    }
+
+    .oque__header {
+      text-align: center;
+      max-width: 620px;
+      margin-inline: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-bottom: 3rem;
+    }
+
+    .oque__title {
+      font-family: var(--font-titulo);
+      font-size: clamp(1.9rem, 3vw, 2.6rem);
+      font-weight: 400;
+      color: var(--texto);
+    }
+
+    .oque__sub {
+      font-size: 0.925rem;
+      color: var(--texto-suave);
+      line-height: 1.8;
+    }
+
+    .oque__grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+    }
+
+    .oque-card {
+      background: #f8faf8;
+      border-radius: var(--r-lg);
+      padding: 1.75rem;
+      display: flex;
+      gap: 1rem;
+      border: 1px solid rgba(80,151,83,0.08);
+    }
+
+    .oque-card__icon {
+      width: 42px;
+      height: 42px;
+      border-radius: var(--r-full);
+      background: rgba(80,151,83,0.12);
+      color: var(--verde-floresta);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .oque-card__body strong {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--texto);
+      margin-bottom: 0.4rem;
+    }
+
+    .oque-card__body p {
+      font-size: 0.835rem;
+      color: var(--texto-suave);
+      line-height: 1.75;
+    }
+
+    /* ═══════════════════════════════════════════════════════
+       SEÇÃO 4 — MODALIDADES
+    ═══════════════════════════════════════════════════════ */
+    .modalidades {
+      background: #f0eaf8;
+      padding-block: 5rem;
+    }
+
+    .modalidades__header {
+      text-align: center;
+      max-width: 560px;
+      margin-inline: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-bottom: 3rem;
+    }
+
+    .modalidades__title {
+      font-family: var(--font-titulo);
+      font-size: clamp(1.9rem, 3vw, 2.5rem);
+      font-weight: 400;
+      color: var(--texto);
+    }
+
+    .modalidades__sub {
+      font-size: 0.9rem;
+      color: var(--texto-suave);
+      line-height: 1.8;
+    }
+
+    .modalidades__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+    }
+
+    .modal-card {
+      background: #fff;
+      border-radius: var(--r-lg);
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      box-shadow: 0 1px 8px rgba(100,50,160,0.05);
+      border: 1px solid rgba(189,146,191,0.15);
+    }
+
+    .modal-card__icon {
+      font-size: 1.5rem;
+      line-height: 1;
+    }
+
+    .modal-card__title {
+      font-family: var(--font-titulo);
+      font-size: 1.05rem;
+      font-weight: 400;
+      color: var(--texto);
+    }
+
+    .modal-card__desc {
+      font-size: 0.835rem;
+      color: var(--texto-suave);
+      line-height: 1.75;
+    }
+
+    /* ═══════════════════════════════════════════════════════
+       SEÇÃO 5 — BENEFÍCIOS
+    ═══════════════════════════════════════════════════════ */
+    .beneficios {
+      background: #fdf0ec;
+      padding-block: 5rem;
+    }
+
+    .beneficios__inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    .beneficios__content {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .beneficios__title {
+      font-family: var(--font-titulo);
+      font-size: clamp(1.8rem, 2.8vw, 2.4rem);
+      font-weight: 400;
+      color: var(--texto);
+    }
+
+    .beneficios__lista {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      list-style: none;
+    }
+
+    .beneficios__lista li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      font-size: 0.875rem;
+      color: var(--texto-suave);
+      line-height: 1.7;
+    }
+
+    .beneficios__lista li::before {
+      content: '';
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: rgba(80,151,83,0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+      background-image: url("data:image/svg+xml,%3Csvg width='10' height='10' viewBox='0 0 24 24' fill='none' stroke='%23509753' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' xmlns='http://www.w3.org/2000/svg'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: 10px;
+    }
+
+    .beneficios__aside {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .beneficios__quote {
+      background: #fff;
+      border-radius: var(--r-lg);
+      padding: 2rem;
+      box-shadow: 0 1px 12px rgba(0,0,0,0.05);
+    }
+
+    .beneficios__quote p {
+      font-family: var(--font-titulo);
+      font-style: italic;
+      font-size: 1.05rem;
+      color: var(--texto);
+      line-height: 1.6;
+      margin-bottom: 0.75rem;
+    }
+
+    .beneficios__quote cite {
+      font-size: 0.75rem;
+      color: var(--texto-suave);
+      font-style: normal;
+    }
+
+    .beneficios__fonte {
+      font-size: 0.75rem;
+      color: var(--texto-suave);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .beneficios__fonte a {
+      color: var(--verde-floresta);
+      font-weight: 600;
+      text-decoration: underline;
+      text-decoration-color: transparent;
+      transition: text-decoration-color 0.2s;
+    }
+
+    .beneficios__fonte a:hover {
+      text-decoration-color: var(--verde-floresta);
+    }
+
+    /* ═══════════════════════════════════════════════════════
+       SEÇÃO 6 — COMO COMEÇAR?
+    ═══════════════════════════════════════════════════════ */
+    .comecar {
+      background: #f9f6f0;
+      padding-block: 5rem;
+    }
+
+    .comecar__header {
+      text-align: center;
+      max-width: 520px;
+      margin-inline: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-bottom: 3rem;
+    }
+
+    .comecar__title {
+      font-family: var(--font-titulo);
+      font-size: clamp(1.9rem, 3vw, 2.5rem);
+      font-weight: 400;
+      color: var(--texto);
+    }
+
+    .comecar__sub {
+      font-size: 0.9rem;
+      color: var(--texto-suave);
+      line-height: 1.8;
+    }
+
+    .comecar__steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .step-card {
+      background: #fff;
+      border-radius: var(--r-lg);
+      padding: 2rem 1.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      box-shadow: 0 1px 10px rgba(0,0,0,0.05);
+    }
+
+    .step-card__num {
+      width: 36px;
+      height: 36px;
+      border-radius: var(--r-full);
+      background: var(--verde-floresta);
+      color: #fff;
+      font-size: 0.875rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .step-card__title {
+      font-family: var(--font-titulo);
+      font-size: 1.05rem;
+      font-weight: 400;
+      color: var(--texto);
+    }
+
+    .step-card__desc {
+      font-size: 0.845rem;
+      color: var(--texto-suave);
+      line-height: 1.75;
+    }
+
+    .comecar__cta {
+      text-align: center;
+    }
+
+    /* ═══════════════════════════════════════════════════════
+       FOOTER
+    ═══════════════════════════════════════════════════════ */
+    .arte-footer {
+      background: #1a2b1c;
+      padding-block: 2.5rem;
+    }
+
+    .arte-footer__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .arte-footer__brand {
+      font-family: var(--font-titulo);
+      font-size: 0.78rem;
+      color: rgba(255,255,255,0.45);
+    }
+
+    .arte-footer__brand strong {
+      color: var(--verde-menta);
+      font-weight: 400;
+    }
+
+    .arte-footer__copy {
+      font-size: 0.72rem;
+      color: rgba(255,255,255,0.28);
+    }
+
+    .arte-footer__back {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.78rem;
+      color: rgba(255,255,255,0.45);
+      transition: color 0.2s;
+    }
+
+    .arte-footer__back:hover { color: var(--verde-menta); }
+
+    /* ── RESPONSIVO ─────────────────────────────────────── */
+    @media (max-width: 768px) {
+      .hero__inner,
+      .destaque__inner,
+      .beneficios__inner {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .hero__visual { display: none; }
+
+      .oque__grid { grid-template-columns: 1fr; }
+
+      .modalidades__grid { grid-template-columns: repeat(2, 1fr); }
+
+      .comecar__steps { grid-template-columns: 1fr; }
+
+      .arte-footer__inner { flex-direction: column; text-align: center; }
+    }
+
+    @media (max-width: 480px) {
+      .modalidades__grid { grid-template-columns: 1fr; }
+      .hero__cta { flex-direction: column; }
+      .destaque__cta { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="arte-header">
+    <div class="container arte-header__inner">
+      <a href="index.html" class="arte-header__back" aria-label="Voltar ao site">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m15 18-6-6 6-6"/>
+        </svg>
+        Voltar
+      </a>
+      <span class="arte-header__logo">Saúde Mental <strong>Em Foco</strong></span>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="sideMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MENU LATERAL -->
+  <div class="menu-overlay" id="menuOverlay" aria-hidden="true"></div>
+  <aside class="side-menu" id="sideMenu" role="dialog" aria-modal="true" aria-label="Navegação">
+    <div class="side-menu__top">
+      <span class="side-menu__label">Navegação</span>
+      <button class="side-menu__close" id="menuClose" aria-label="Fechar menu">&#x2715;</button>
+    </div>
+    <nav class="side-menu__nav">
+      <a href="index.html" class="side-menu__item">
+        <span class="side-menu__icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </span>
+        <span class="side-menu__text"><strong>Home</strong><small>Sobre o projeto</small></span>
+      </a>
+      <a href="buscarajuda.html" class="side-menu__item">
+        <span class="side-menu__icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.1 3 5.5l7 7Z"/></svg>
+        </span>
+        <span class="side-menu__text"><strong>Buscar Ajuda</strong><small>Terapia com valor social</small></span>
+      </a>
+      <a href="arteterapia.html" class="side-menu__item is-active">
+        <span class="side-menu__icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4c0 1.5-.8 2.8-2 3.5V12l2 2-2 2v1.5A4 4 0 0 1 12 22a4 4 0 0 1-2-7.5V16l-2-2 2-2V9.5A4 4 0 0 1 8 6a4 4 0 0 1 4-4Z"/></svg>
+        </span>
+        <span class="side-menu__text"><strong>Arteterapia</strong><small>Expressão criativa</small></span>
+      </a>
+      <a href="indicacoes.html" class="side-menu__item">
+        <span class="side-menu__icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </span>
+        <span class="side-menu__text"><strong>Indicações</strong><small>Livros e filmes</small></span>
+      </a>
+      <a href="index.html" class="side-menu__item">
+        <span class="side-menu__icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        </span>
+        <span class="side-menu__text"><strong>Contato</strong><small>Fale conosco</small></span>
+      </a>
+    </nav>
+    <p class="side-menu__footer">Saúde Mental Em Foco é um projeto em construção, feito com intenção real.</p>
+  </aside>
+
+
+  <!-- ═══════ SEÇÃO 1 — HERO ═══════ -->
+  <section class="hero" aria-label="Arteterapia — introdução">
+
+    <div class="hero__deco" aria-hidden="true">
+      <svg viewBox="0 0 1440 560" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
+        <circle cx="1360" cy="80"  r="120" fill="rgba(168,220,171,0.07)"/>
+        <circle cx="1360" cy="80"  r="70"  fill="rgba(168,220,171,0.05)"/>
+        <ellipse cx="80" cy="440" rx="100" ry="38" fill="rgba(168,220,171,0.05)" transform="rotate(-15 80 440)"/>
+      </svg>
+    </div>
+
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <span class="badge badge--verde">Arteterapia</span>
+        <h1 class="hero__title">
+          Arte como
+          <em>caminho interno</em>
+        </h1>
+        <p class="hero__desc">
+          Você não precisa saber desenhar, pintar ou escrever bem. A arteterapia usa a expressão criativa como linguagem para acessar emoções que palavras não alcançam com leveza e sem julgamentos.
+        </p>
+        <div class="hero__cta">
+          <a href="#o-que-e" class="btn btn--white">
+            O que é arteterapia?
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 5v14"/><path d="m19 12-7 7-7-7"/>
+            </svg>
+          </a>
+          <a href="#como-comecar" class="btn btn--outline-white">Como começar</a>
+        </div>
+      </div>
+
+      <div class="hero__visual" aria-hidden="true">
+        <img src="assets/img/img-arteterapia.svg" alt="">
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════ SEÇÃO 2 — DESTAQUE ═══════ -->
+  <section class="destaque" aria-label="Destaque — Nise da Silveira">
+    <div class="container destaque__inner">
+
+      <div class="destaque__img-wrap">
+        <img src="assets/img/nise-da-silveira-psiquiatra-brasileira.jpg" alt="Nise da Silveira pintando com um paciente no ateliê do Hospital Psiquiátrico do Engenho de Dentro, Rio de Janeiro, década de 1950" loading="lazy" style="width: 800px; height: auto;">
+      </div>
+
+      <div class="destaque__content">
+        <span class="badge badge--light">Nise da Silveira</span>
+        <h2 class="destaque__title">
+          A mulher que deu lápis a quem tinha sido silenciado
+        </h2>
+        <p class="destaque__desc">
+          Nise da Silveira foi uma psiquiatra brasileira que, em 1946, recusou-se a aplicar eletrochoque e lobotomia em pacientes com esquizofrenia. Em vez disso, abriu ateliês de pintura e escultura no Hospital Psiquiátrico do Engenho de Dentro, no Rio de Janeiro.
+        </p>
+        <p class="destaque__desc">
+          O resultado foi revolucionário: pacientes que haviam sido silenciados por anos produziram obras de enorme expressividade. Nise documentou tudo, fundou o Museu de Imagens do Inconsciente e mudou para sempre o olhar da psiquiatria sobre a arte.
+        </p>
+        <blockquote class="destaque__quote">
+          <p>"O ser humano precisa criar. Quando não pode criar com as mãos, cria com a mente."</p>
+          <cite>— Nise da Silveira</cite>
+        </blockquote>
+        <div class="destaque__cta">
+          <a href="https://www.youtube.com/watch?v=-m4F6HA1gyE" target="_blank" rel="noopener noreferrer" class="btn btn--green">
+            Filme biográfico "Nise: O Coração da Loucura"
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+              <polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
+            </svg>
+          </a>
+          <a href="https://museuimagensdoinconsciente.org.br/" target="_blank" rel="noopener noreferrer" class="btn btn--outline-green">
+            Museu do Inconsciente
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ═══════ SEÇÃO 3 — O QUE É ARTETERAPIA? ═══════ -->
+  <section class="oque" id="o-que-e" aria-label="O que é arteterapia">
+    <div class="container">
+
+      <div class="oque__header">
+        <span class="badge badge--light" style="margin-inline:auto">Conceito</span>
+        <h2 class="oque__title">O que é arteterapia?</h2>
+        <p class="oque__sub">
+          Arteterapia usa processos criativos — pintura, desenho, escrita, música, teatro — como caminho para o autoconhecimento. O resultado não precisa ser bonito. O que aparece enquanto você cria é o ponto.
+        </p>
+      </div>
+
+      <div class="oque__grid">
+
+        <div class="oque-card">
+          <span class="oque-card__icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#529A55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pencil-line-icon lucide-pencil-line"><path d="M13 21h8"/><path d="m15 5 4 4"/><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/></svg>
+          </span>
+          <div class="oque-card__body">
+            <strong>Não precisa saber desenhar</strong>
+            <p>Traços e rabiscos dizem tanto quanto qualquer coisa acabada, às vezes mais. O que fica no papel é só o rastro, o que acontece enquanto você faz é o que interessa.</p>
+          </div>
+        </div>
+
+        <div class="oque-card">
+          <span class="oque-card__icon" aria-hidden="true">
+            <svg width="20" height="20" <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#529A55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-person-standing-icon lucide-person-standing"><circle cx="12" cy="5" r="1"/><path d="m9 20 3-6 3 6"/><path d="m6 8 6 2 6-2"/><path d="M12 10v4"/></svg>
+          </span>
+          <div class="oque-card__body">
+            <strong>Qualquer pessoa pode praticar</strong>
+            <p>Crianças, adultos, idosos, a arteterapia se adapta a qualquer fase da vida. Pode ser feita individualmente, em grupo ou com acompanhamento profissional.</p>
+          </div>
+        </div>
+
+        <div class="oque-card">
+          <span class="oque-card__icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#529A55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-lightbulb-icon lucide-lightbulb"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+          </span>
+          <div class="oque-card__body">
+            <strong>Fala o que palavras não dizem</strong>
+            <p>Certas emoções existem antes da linguagem verbal. A expressão criativa acessa essas camadas mais profundas, especialmente em traumas, luto e ansiedade.</p>
+          </div>
+        </div>
+
+        <div class="oque-card">
+          <span class="oque-card__icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.1 3 5.5l7 7Z"/>
+            </svg>
+          </span>
+          <div class="oque-card__body">
+            <strong>Complementa (não substitui) a terapia</strong>
+            <p>A arteterapia pode ser praticada de forma autônoma ou junto à psicoterapia. Não é um tratamento clínico, mas tem evidências documentadas de benefícios.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════ SEÇÃO 4 — MODALIDADES ═══════ -->
+  <section class="modalidades" aria-label="Modalidades de arteterapia">
+    <div class="container">
+
+      <div class="modalidades__header">
+        <span class="badge badge--lavanda" style="margin-inline:auto">Modalidades</span>
+        <h2 class="modalidades__title">Modalidades</h2>
+        <p class="modalidades__sub">Existem muitas formas de expressão criativa com potencial terapêutico. Escolha a que ressoa com você, ou experimente várias.</p>
+      </div>
+
+      <div class="modalidades__grid">
+
+        <div class="modal-card">
+          <span class="modal-card__icon" aria-hidden="true">✏️</span>
+          <h3 class="modal-card__title">Desenho livre</h3>
+          <p class="modal-card__desc">Sem tema fixo, sem regras. Deixar o lápis ou caneta se mover livremente revela padrões e emoções que a mente consciente não percebe.</p>
+        </div>
+
+        <div class="modal-card">
+          <span class="modal-card__icon" aria-hidden="true">🎨</span>
+          <h3 class="modal-card__title">Pintura narrativa</h3>
+          <p class="modal-card__desc">Usar cores e formas para contar uma história pessoal, real ou simbólica. A narrativa visual externaliza o que muitas vezes não conseguimos verbalizar.</p>
+        </div>
+
+        <div class="modal-card">
+          <span class="modal-card__icon" aria-hidden="true">📝</span>
+          <h3 class="modal-card__title">Escrita criativa</h3>
+          <p class="modal-card__desc">Poemas, cartas que nunca serão enviadas, contos, diários. A escrita terapêutica organiza pensamentos e processa experiências difíceis com distância segura.</p>
+        </div>
+
+        <div class="modal-card">
+          <span class="modal-card__icon" aria-hidden="true">🎭</span>
+          <h3 class="modal-card__title">Teatroterapia</h3>
+          <p class="modal-card__desc">Representar papéis, improvisar cenas ou encenar memórias ajuda a ressignificar experiências e desenvolver empatia e habilidades sociais.</p>
+        </div>
+
+        <div class="modal-card">
+          <span class="modal-card__icon" aria-hidden="true">🎵</span>
+          <h3 class="modal-card__title">Musicoterapia</h3>
+          <p class="modal-card__desc">Ouvir, criar ou interpretar música com intenção terapêutica. Ritmo e melodia acessam estados emocionais profundos e regulam o sistema nervoso.</p>
+        </div>
+
+        <div class="modal-card">
+          <span class="modal-card__icon" aria-hidden="true">📚</span>
+          <h3 class="modal-card__title">Biblioterapia</h3>
+          <p class="modal-card__desc">Usar a leitura de forma intencional para processar emoções. Identificar-se com personagens e narrativas cria espaço para reflexão e autoconhecimento.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════ SEÇÃO 5 — BENEFÍCIOS ═══════ -->
+  <section class="beneficios" aria-label="Benefícios documentados da arteterapia">
+    <div class="container beneficios__inner">
+
+      <div class="beneficios__content">
+        <span class="badge badge--terra">Benefícios documentados</span>
+        <h2 class="beneficios__title">Benefícios documentados</h2>
+        <ul class="beneficios__lista">
+          <li>Reduz sintomas de ansiedade e depressão</li>
+          <li>Melhora a regulação emocional em adultos e crianças</li>
+          <li>Auxilia no processamento de traumas</li>
+          <li>Aumenta a autoestima e o senso de identidade</li>
+          <li>Promove relaxamento e redução do estresse</li>
+          <li>Melhora a comunicação em pessoas com dificuldade verbal</li>
+          <li>Apoia cuidadores e pacientes em cuidados paliativos</li>
+        </ul>
+      </div>
+
+      <div class="beneficios__aside">
+        <blockquote class="beneficios__quote">
+          <p>"A Arteterapia estimula a expressão criativa, auxilia no desenvolvimento motor, no raciocínio e no relacionamento afetivo. Através da arte é promovida a ressignificação dos conflitos, promovendo a reorganização das próprias percepções, ampliando a percepção do indivíduo sobre si e do mundo."</p>
+          <cite>— Portaria nº 849/2017, Ministério da Saúde do Brasil, Anexo</cite>
+        </blockquote>
+        
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ═══════ SEÇÃO 6 — COMO COMEÇAR? ═══════ -->
+  <section class="comecar" id="como-comecar" aria-label="Como começar com arteterapia">
+    <div class="container">
+
+      <div class="comecar__header">
+        <span class="badge badge--light" style="margin-inline:auto">Primeiros passos</span>
+        <h2 class="comecar__title">Como começar?</h2>
+        <p class="comecar__sub">Você não precisa de nada especial. Um lápis e um papel já são suficientes para o primeiro passo.</p>
+      </div>
+
+      <div class="comecar__steps">
+
+        <div class="step-card">
+          <span class="step-card__num" aria-hidden="true">1</span>
+          <h3 class="step-card__title">Comece no papel</h3>
+          <p class="step-card__desc">Pegue uma folha em branco e deixe a mão se mover sem objetivo. Não corrija, não apague. O que aparecer é exatamente o que precisa aparecer.</p>
+        </div>
+
+        <div class="step-card">
+          <span class="step-card__num" aria-hidden="true">2</span>
+          <h3 class="step-card__title">Explore o que surge</h3>
+          <p class="step-card__desc">Depois de criar, olhe com curiosidade — não com julgamento. O que essa imagem ou texto diz sobre como você está? Não há resposta errada.</p>
+        </div>
+
+        <div class="step-card">
+          <span class="step-card__num" aria-hidden="true">3</span>
+          <h3 class="step-card__title">Busque apoio se quiser</h3>
+          <p class="step-card__desc">Se quiser aprofundar, procure um(a) arteterapeuta credenciado(a) pela UBAAT. A prática acompanhada potencializa os resultados para questões mais complexas.</p>
+        </div>
+
+      </div>
+
+      <!-- <div class="comecar__cta">
+        <a href="buscarajuda.html" class="btn btn--green">
+          Ver locais de atendimento acessível
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+          </svg>
+        </a>
+      </div> -->
+
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="arte-footer">
+    <div class="container arte-footer__inner">
+      <span class="arte-footer__brand">Saúde Mental <strong>Em Foco</strong></span>
+      <span class="arte-footer__copy">Conteúdo informativo — não substitui acompanhamento profissional</span>
+      <a href="index.html" class="arte-footer__back">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m15 18-6-6 6-6"/>
+        </svg>
+        Voltar ao site
+      </a>
+    </div>
+  </footer>
+
+  <script src="js/menu.js"></script>
+
+</body>
+</html>

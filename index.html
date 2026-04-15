@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Saúde Mental Em Foco — arteterapia, terapia social e recursos gratuitos para cuidar da mente." />
+  <title>Saúde Mental Em Foco</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Young+Serif&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header" id="header">
+    <div class="header__inner container">
+
+      <a href="/" class="logo" aria-label="Saúde Mental Em Foco — página inicial">
+        Saúde Mental <br> <strong>Em Foco</strong>
+      </a>
+
+      <button class="hamburger" id="hamburgerBtn" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="sideMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- ===================== MENU LATERAL ===================== -->
+  <div class="menu-overlay" id="menuOverlay" aria-hidden="true"></div>
+
+  <aside class="side-menu" id="sideMenu" role="dialog" aria-modal="true" aria-label="Navegação">
+
+    <div class="side-menu__top">
+      <span class="side-menu__label">Navegação</span>
+      <button class="side-menu__close" id="menuClose" aria-label="Fechar menu">&#x2715;</button>
+    </div>
+
+    <nav class="side-menu__nav">
+
+      <a href="#" class="side-menu__item is-active" data-goto="0">
+        <span class="side-menu__icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+            <polyline points="9 22 9 12 15 12 15 22"/>
+          </svg>
+        </span>
+        <span class="side-menu__text">
+          <strong>Home</strong>
+          <small>Sobre o projeto</small>
+        </span>
+      </a>
+
+      <a href="#" class="side-menu__item" data-goto="1">
+        <span class="side-menu__icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.1 3 5.5l7 7Z"/>
+          </svg>
+        </span>
+        <span class="side-menu__text">
+          <strong>Buscar Ajuda</strong>
+          <small>Terapia com valor social</small>
+        </span>
+      </a>
+
+      <a href="#" class="side-menu__item" data-goto="2">
+        <span class="side-menu__icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M12 8v4l3 3"/>
+          </svg>
+        </span>
+        <span class="side-menu__text">
+          <strong>Recursos</strong>
+          <small>Arteterapia · Livros · Filmes</small>
+        </span>
+      </a>
+
+      <a href="#" class="side-menu__item" data-goto="3">
+        <span class="side-menu__icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="8" r="4"/>
+            <path d="M6 20v-2a6 6 0 0 1 12 0v2"/>
+          </svg>
+        </span>
+        <span class="side-menu__text">
+          <strong>Sobre</strong>
+          <small>Quem somos e nossos valores</small>
+        </span>
+      </a>
+
+      <a href="#" class="side-menu__item" data-goto="6">
+        <span class="side-menu__icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect width="20" height="16" x="2" y="4" rx="2"/>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+          </svg>
+        </span>
+        <span class="side-menu__text">
+          <strong>Contato</strong>
+          <small>Fale conosco</small>
+        </span>
+      </a>
+
+    </nav>
+
+
+  </aside>
+
+  <!-- ===================== SETAS ===================== -->
+  <button class="arrow arrow--prev" id="prevBtn" aria-label="Seção anterior" disabled>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m15 18-6-6 6-6"/>
+    </svg>
+  </button>
+
+  <button class="arrow arrow--next" id="nextBtn" aria-label="Próxima seção">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m9 18 6-6-6-6"/>
+    </svg>
+  </button>
+
+  <!-- ===================== DOTS ===================== -->
+  <div class="dots-wrap" aria-label="Indicadores de seção">
+    <div class="dots" id="dots" role="tablist"></div>
+  </div>
+
+  <!-- ===================== CONTEÚDO ===================== -->
+  <main class="scroll-wrap" id="scrollWrap">
+
+    <!-- SEÇÃO 0 — HOME -->
+    <section class="slide slide--hero" id="slide-0" data-index="0" aria-label="Home">
+
+      <!-- Wave decorativa inferior -->
+      <div class="home__wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 110" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0,55 C200,95 400,15 600,55 C800,95 1000,15 1200,55 C1300,75 1380,40 1440,55 L1440,110 L0,110Z"
+                fill="rgba(168,220,171,0.32)"/>
+          <path d="M0,75 C300,115 600,35 900,75 C1100,102 1300,45 1440,75 L1440,110 L0,110Z"
+                fill="rgba(168,220,171,0.18)"/>
+        </svg>
+      </div>
+
+      <!-- Pontinhos decorativos -->
+      <div class="home__deco" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+
+      <div class="container slide__inner">
+        <div class="home__layout">
+
+          <!-- Texto -->
+          <div class="home__content">
+            <h1 class="home__title">
+              Saúde Mental
+              <em>em Foco</em>
+            </h1>
+            <p class="home__desc">
+              Saúde mental não precisa ser um assunto pesado. Aqui, indicamos livros, filmes, conteúdos sobre arteterapia e locais que disponibilizam terapia com valor social, reunidos para facilitar o primeiro passo.
+            </p>
+            <p class="home__sub">Um projeto pessoal em construção, feito com intenção real.</p>
+            <div class="home__cta">
+              <a href="#" class="btn btn--green" data-goto="2">
+                Explorar recursos
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+                </svg>
+              </a>
+              <a href="#" class="btn btn--ghost" data-goto="1">Buscar ajuda</a>
+            </div>
+          </div>
+
+          <!-- Ilustração -->
+        <img class="home__img" src="assets/img/img-home.svg" alt="">
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 1 — BUSCAR AJUDA -->
+    <section class="slide slide--buscar" id="slide-1" data-index="1" aria-label="Buscar Ajuda">
+
+      <!-- Círculos concêntricos decorativos (fundo direito) -->
+      <div class="slide__deco" aria-hidden="true">
+        <svg viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="1300" cy="130" r="240" fill="none" stroke="rgba(80,151,83,0.12)" stroke-width="1.5"/>
+          <circle cx="1300" cy="130" r="175" fill="none" stroke="rgba(80,151,83,0.09)" stroke-width="1.5"/>
+          <circle cx="1300" cy="130" r="110" fill="none" stroke="rgba(80,151,83,0.07)" stroke-width="1.5"/>
+          <circle cx="1300" cy="130" r="52"  fill="none" stroke="rgba(80,151,83,0.05)" stroke-width="1.5"/>
+        </svg>
+      </div>
+
+      <div class="container slide__inner">
+        <div class="buscar__layout">
+
+          <!-- Coluna esquerda: texto + CTA -->
+          <div class="buscar__content">
+            <span class="badge">Terapia Social</span>
+            <h2 class="buscar__title">
+              Terapia com valor <br> acessível
+            </h2>
+            <p class="buscar__desc">
+              Cuidar da saúde mental não precisa ser um privilégio. Encontre serviços com valor social próximo de você.
+            </p>
+            <div class="buscar__cta">
+              <a href="buscarajuda.html" class="btn btn--buscar-primary">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Ver locais de atendimento
+              </a>
+              <a href="tel:188" class="btn btn--buscar-outline buscar__botao188">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 5.55 5.55l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                CVV: 188
+              </a>
+            </div>
+          </div>
+
+          <img src="assets/img/img-locais.svg" alt="" class="buscar__img">
+          
+        </div><!-- /buscar__layout -->
+      </div>
+    </section>
+
+    <!-- SEÇÃO 2 — RECURSOS -->
+    <section class="slide slide--recursos" id="slide-2" data-index="2" aria-label="Recursos">
+
+      <!-- Linha ascendente decorativa -->
+      <div class="slide__deco" aria-hidden="true">
+        <svg viewBox="0 0 1440 720" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Linha principal -->
+          <path d="M-40 680 C200 560 500 400 800 280 C1000 200 1220 150 1480 90"
+                fill="none" stroke="rgba(80,151,83,0.18)" stroke-width="1.5"/>
+          <!-- Pequenos ovais ao longo da linha -->
+          <ellipse cx="120" cy="625" rx="14" ry="5" fill="rgba(80,151,83,0.22)" transform="rotate(-28 120 625)"/>
+          <ellipse cx="320" cy="518" rx="14" ry="5" fill="rgba(80,151,83,0.18)" transform="rotate(-30 320 518)"/>
+          <ellipse cx="540" cy="410" rx="14" ry="5" fill="rgba(80,151,83,0.16)" transform="rotate(-28 540 410)"/>
+          <ellipse cx="750" cy="315" rx="14" ry="5" fill="rgba(80,151,83,0.14)" transform="rotate(-25 750 315)"/>
+          <ellipse cx="960" cy="238" rx="14" ry="5" fill="rgba(80,151,83,0.12)" transform="rotate(-22 960 238)"/>
+          <ellipse cx="1180" cy="168" rx="12" ry="4" fill="rgba(80,151,83,0.10)" transform="rotate(-18 1180 168)"/>
+          <!-- Círculo decorativo superior esquerdo -->
+          <circle cx="72" cy="110" r="38" fill="none" stroke="rgba(80,151,83,0.13)" stroke-width="1.5"/>
+          <circle cx="72" cy="110" r="22" fill="rgba(80,151,83,0.08)"/>
+        </svg>
+      </div>
+
+      <div class="container slide__inner">
+
+        <!-- Cabeçalho -->
+        <div class="recursos__header">
+          <span class="badge">Recursos</span>
+          <h2 class="recursos__title">
+            Recursos para o<br>seu bem-estar
+          </h2>
+          <p class="recursos__sub">Terapia acessível, arte e cultura sobre saúde mental.</p>
+        </div>
+
+        <!-- Cards -->
+        <div class="recursos__grid">
+
+          <!-- Card: Terapia Social -->
+          <div class="recurso-card">
+            <span class="recurso-card__icon recurso-card__icon--verde" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.1 3 5.5l7 7Z"/>
+              </svg>
+            </span>
+            <h3 class="recurso-card__title">Terapia Social</h3>
+            <p class="recurso-card__desc">
+              Listamos clínicas-escola e serviços universitários que oferecem atendimento psicológico acessível em Curitiba. Todos os serviços são conduzidos por estudantes supervisionados por profissionais qualificados.
+            </p>
+            <div class="recurso-card__toggle-row" aria-hidden="true">
+              <span class="toggle"></span>
+            </div>
+            <a href="buscarajuda.html" class="recurso-card__link">
+              Saiba mais
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10"/>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Card: Arteterapia -->
+          <div class="recurso-card">
+            <span class="recurso-card__icon recurso-card__icon--lavanda" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a4 4 0 0 1 4 4c0 1.5-.8 2.8-2 3.5V12l2 2-2 2v1.5A4 4 0 0 1 12 22a4 4 0 0 1-2-7.5V16l-2-2 2-2V9.5A4 4 0 0 1 8 6a4 4 0 0 1 4-4Z"/>
+              </svg>
+            </span>
+            <h3 class="recurso-card__title">Arteterapia</h3>
+            <p class="recurso-card__desc">
+              A expressão criativa como caminho para o autoconhecimento. Pintura, escrita, música e outras linguagens que ajudam a acessar o que palavras não alcançam.
+            </p>
+            <ul class="recurso-card__lista" aria-label="Exemplos de arteterapia">
+              <li>Escrita terapêutica</li>
+              <li>Mandala como meditação</li>
+              <li>Pintura livre e expressiva</li>
+              <li>Diário visual</li>
+            </ul>
+            <a href="arteterapia.html" class="recurso-card__link">
+              Saiba mais
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10"/>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Card: Indicações -->
+          <div class="recurso-card">
+            <span class="recurso-card__icon recurso-card__icon--terra" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+              </svg>
+            </span>
+            <h3 class="recurso-card__title">Indicações</h3>
+            <p class="recurso-card__desc">
+              Uma curadoria de livros e filmes para quem quer entender mais sobre saúde mental, terapia e os labirintos da experiência humana.
+            </p>
+            <ul class="recurso-card__lista" aria-label="Tipos de indicações">
+              <li>Livros sobre psicologia prática</li>
+              <li>Filmes que abordam saúde mental</li>
+              <li>Artigos acessíveis</li>
+            </ul>
+            <a href="indicacoes.html" class="recurso-card__link">
+              Saiba mais
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10"/>
+              </svg>
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SEÇÃO 3 — SOBRE -->
+    <section class="slide slide--sobre" id="slide-3" data-index="3" aria-label="Sobre">
+
+      <!-- Ovals decorativos -->
+      <div class="slide__deco" aria-hidden="true">
+        <svg viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <!-- Oval grande superior direito -->
+          <ellipse cx="1200" cy="80"  rx="130" ry="50" fill="rgba(219,170,166,0.28)" transform="rotate(-15 1200 80)"/>
+          <ellipse cx="1320" cy="50"  rx="80"  ry="30" fill="rgba(219,170,166,0.18)" transform="rotate(-15 1320 50)"/>
+          <!-- Oval médio esquerdo -->
+          <ellipse cx="80"  cy="380" rx="90"  ry="34" fill="rgba(219,170,166,0.22)" transform="rotate(-20 80 380)"/>
+          <!-- Oval pequeno superior centro -->
+          <ellipse cx="660" cy="55"  rx="55"  ry="20" fill="rgba(219,170,166,0.18)" transform="rotate(-10 660 55)"/>
+          <!-- Círculo decorativo inferior esquerdo -->
+          <circle cx="120" cy="620" r="55" fill="rgba(219,170,166,0.15)"/>
+          <circle cx="120" cy="620" r="30" fill="rgba(219,170,166,0.10)"/>
+        </svg>
+      </div>
+
+      <div class="container slide__inner">
+        <div class="sobre__layout">
+
+          <!-- Coluna esquerda -->
+          <div class="sobre__content">
+            <span class="badge badge--sobre">O que é o Saúde Mental Em Foco?</span>
+            <h2 class="sobre__title">
+              Projeto em construção, feito com intenção real.
+            </h2>
+            <p class="sobre__desc">
+              O <strong>Saúde Mental Em Foco</strong> é um projeto pessoal de aprendizado em desenvolvimento web — e ao mesmo tempo, uma iniciativa genuína de reunir e compartilhar recursos sobre <strong>saúde mental</strong> de forma acessível.
+            </p>
+            <p class="sobre__desc">
+              O site ainda está crescendo, cada recurso adicionado aqui é pesquisado e escolhido com cuidado, pensando em pessoas que buscam apoio ou informação sem saber por onde começar.
+            </p>
+            <p class="sobre__nota">— em construção com cuidado</p>
+          </div>
+
+          <!-- Coluna direita: valores -->
+          <div class="sobre__valores">
+            <p class="sobre__valores-label">Valores que guiam o projeto</p>
+
+            <div class="valor-card">
+              <span class="valor-card__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                  <circle cx="12" cy="12" r="3"/>
+                </svg>
+              </span>
+              <div class="valor-card__text">
+                <strong>Honestidade</strong>
+                <p>Este site não promete curas, não vende soluções rápidas e não usa linguagem de autoajuda vaga.</p>
+              </div>
+            </div>
+
+            <div class="valor-card">
+              <span class="valor-card__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                </svg>
+              </span>
+              <div class="valor-card__text">
+                <strong>Acessibilidade</strong>
+                <p>Saúde mental não pode ser privilégio. Todo conteúdo é gratuito e as indicações de serviços priorizam o que é público ou de valor social.</p>
+              </div>
+            </div>
+
+            <div class="valor-card">
+              <span class="valor-card__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+                  <polyline points="17 6 23 6 23 12"/>
+                </svg>
+              </span>
+              <div class="valor-card__text">
+                <strong>Crescimento contínuo</strong>
+                <p>O site está em construção ativa. Novas páginas, novos recursos e correções acontecem com o tempo.</p>
+              </div>
+            </div>
+
+          </div>
+        </div><!-- /sobre__layout -->
+      </div>
+    </section>
+
+    <!-- SEÇÃO 4 — DOSES DE BEM-ESTAR -->
+    <section class="slide slide--dicas" id="slide-4" data-index="4" aria-label="Doses de Bem-estar">
+
+      <!-- Decoração: ovals, pílulas e corações -->
+      <div class="slide__deco" aria-hidden="true">
+        <svg viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <!-- Ovals espalhados -->
+          <ellipse cx="110" cy="320" rx="52" ry="20" fill="rgba(149,90,185,0.22)" transform="rotate(-20 110 320)"/>
+          <ellipse cx="290" cy="85"  rx="35" ry="13" fill="rgba(149,90,185,0.18)" transform="rotate(-15 290 85)"/>
+          <ellipse cx="820" cy="210" rx="38" ry="14" fill="rgba(149,90,185,0.15)" transform="rotate(-10 820 210)"/>
+          <ellipse cx="1080" cy="390" rx="46" ry="17" fill="rgba(149,90,185,0.18)" transform="rotate(-18 1080 390)"/>
+          <ellipse cx="540" cy="590" rx="42" ry="16" fill="rgba(149,90,185,0.20)" transform="rotate(-12 540 590)"/>
+          <ellipse cx="1280" cy="155" rx="30" ry="11" fill="rgba(149,90,185,0.16)" transform="rotate(-20 1280 155)"/>
+          <ellipse cx="1380" cy="490" rx="55" ry="21" fill="rgba(149,90,185,0.14)" transform="rotate(-15 1380 490)"/>
+          <!-- Círculo grande inferior direito -->
+          <circle cx="1360" cy="680" r="110" fill="rgba(149,90,185,0.10)"/>
+          <!-- Pílula esquerda superior -->
+          <rect x="60" y="120" width="60" height="26" rx="13" fill="none" stroke="rgba(149,90,185,0.35)" stroke-width="2" transform="rotate(-40 90 133)"/>
+          <!-- Pílula esquerda inferior -->
+          <rect x="140" y="500" width="52" height="22" rx="11" fill="none" stroke="rgba(149,90,185,0.30)" stroke-width="2" transform="rotate(-30 166 511)"/>
+          <!-- Pílula direita superior -->
+          <rect x="1050" cy="80" x="1050" y="55" width="65" height="26" rx="13" fill="none" stroke="rgba(149,90,185,0.32)" stroke-width="2" transform="rotate(-35 1082 68)"/>
+          <!-- Pílula direita inferior -->
+          <rect x="1260" y="310" width="55" height="22" rx="11" fill="none" stroke="rgba(149,90,185,0.28)" stroke-width="2" transform="rotate(-25 1287 321)"/>
+          <!-- Coração esquerdo inferior -->
+          <path d="M105 430 C105 410 85 395 70 410 C55 425 55 445 105 475 C155 445 155 425 140 410 C125 395 105 410 105 430Z"
+                fill="rgba(149,90,185,0.30)"/>
+          <!-- Coração direito -->
+          <path d="M1010 330 C1010 303 982 285 962 303 C942 320 942 345 1010 380 C1078 345 1078 320 1058 303 C1038 285 1010 303 1010 330Z"
+                fill="rgba(149,90,185,0.22)"/>
+        </svg>
+      </div>
+
+      <div class="container slide__inner">
+        <div class="dicas__layout">
+
+          <!-- Cabeçalho + controles -->
+          <div class="dicas__header">
+            <span class="badge badge--dicas">Interativo</span>
+            <h2 class="dicas__title">Doses de Bem-estar</h2>
+            <p class="dicas__desc">Escolha um tema e explore uma dica aleatória — uma prática, uma perspectiva, um ponto de partida.</p>
+          </div>
+
+          <!-- Seletor de temas -->
+          <div class="dicas__temas" role="group" aria-label="Selecione o tema">
+            <p class="dicas__temas-label">Selecione o tema</p>
+            <div class="dicas__pills">
+              <button class="dica-pill is-active" data-tema="ansiedade">Ansiedade</button>
+              <button class="dica-pill" data-tema="autoestima">Autoestima</button>
+              <button class="dica-pill" data-tema="sono">Sono</button>
+              <button class="dica-pill" data-tema="luto">Luto</button>
+              <button class="dica-pill" data-tema="burnout">Burnout</button>
+              <button class="dica-pill" data-tema="relacionamentos">Relacionamentos</button>
+            </div>
+          </div>
+
+          <!-- Card de dica -->
+          <div class="dica-card" id="dicaCard" aria-live="polite">
+            <div class="dica-card__vazio" id="dicaVazio">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="rgba(149,90,185,0.45)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2"/>
+                <path d="M8 21a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2"/>
+                <rect x="8" y="3" width="8" height="18" rx="1"/>
+              </svg>
+              <p>Clique em "Explorar tema" para ver uma dica aleatória sobre <strong id="temaAtualLabel">ansiedade</strong>.</p>
+            </div>
+            <div class="dica-card__conteudo" id="dicaConteudo" hidden>
+              <div class="dica-card__top">
+                <h3 class="dica-card__titulo" id="dicaTitulo"></h3>
+                <button class="dica-copiar" id="dicaCopiar" aria-label="Copiar dica">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                  </svg>
+                  <span>Copiar</span>
+                </button>
+              </div>
+              <p class="dica-card__desc" id="dicaDesc"></p>
+              <div class="dica-card__pratica" id="dicaPratica">
+                <span class="dica-card__pratica-label" id="dicaPraticaLabel">PRÁTICA</span>
+                <p id="dicaPraticaTexto"></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Botões -->
+          <div class="dicas__cta">
+            <button class="btn dicas__btn-explorar" id="dicaExplorar">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2"/>
+                <path d="M8 21a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2"/>
+                <rect x="8" y="3" width="8" height="18" rx="1"/>
+              </svg>
+              Explorar tema
+            </button>
+            <button class="btn dicas__btn-outra" id="dicaOutra" hidden>Outra dica</button>
+          </div>
+
+        </div><!-- /dicas__layout -->
+      </div>
+    </section>
+
+    <!-- SEÇÃO 5 — AFIRMAÇÕES -->
+    <section class="slide slide--afirmacoes" id="slide-5" data-index="5" aria-label="Afirmações">
+
+      <!-- Decoração -->
+      <div class="slide__deco" aria-hidden="true">
+        <svg viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="80"   cy="580" r="70"  fill="rgba(180,130,100,0.10)"/>
+          <circle cx="80"   cy="580" r="40"  fill="rgba(180,130,100,0.08)"/>
+          <circle cx="1380" cy="140" r="90"  fill="rgba(180,130,100,0.10)"/>
+          <circle cx="1380" cy="140" r="52"  fill="rgba(180,130,100,0.08)"/>
+          <ellipse cx="300" cy="80"  rx="45" ry="17" fill="rgba(180,130,100,0.12)" transform="rotate(-12 300 80)"/>
+          <ellipse cx="1100" cy="620" rx="50" ry="18" fill="rgba(180,130,100,0.10)" transform="rotate(-8 1100 620)"/>
+          <ellipse cx="1260" cy="380" rx="38" ry="14" fill="rgba(180,130,100,0.08)" transform="rotate(-15 1260 380)"/>
+        </svg>
+      </div>
+
+      <div class="container slide__inner">
+        <div class="afirm__layout">
+
+          <div class="afirm__header">
+            <span class="badge badge--afirm">Para agora</span>
+            <h2 class="afirm__title">Como você está agora?</h2>
+            <p class="afirm__desc">Sem julgamento. Escolha o que mais se aproxima do que você está sentindo.</p>
+          </div>
+
+          <!-- Grade de emoções -->
+          <div class="afirm__emocoes" role="group" aria-label="Como você está se sentindo">
+            <button class="emocao-btn" data-emocao="ansioso">Ansioso(a)</button>
+            <button class="emocao-btn" data-emocao="triste">Triste</button>
+            <button class="emocao-btn" data-emocao="sobrecarregado">Sobrecarregado(a)</button>
+            <button class="emocao-btn" data-emocao="bem">Bem</button>
+            <button class="emocao-btn" data-emocao="energizado">Energizado(a)</button>
+            <button class="emocao-btn" data-emocao="confuso">Confuso(a)</button>
+          </div>
+
+          <!-- Card de afirmação -->
+          <div class="afirm-card" id="afirmCard" aria-live="polite">
+            <p class="afirm-card__vazio" id="afirmVazio">Selecione como você está se sentindo acima.</p>
+            <div class="afirm-card__conteudo" id="afirmConteudo" hidden>
+              <p class="afirm-card__emocao-label" id="afirmEmocaoLabel"></p>
+              <blockquote class="afirm-card__texto" id="afirmTexto"></blockquote>
+            </div>
+          </div>
+
+          <!-- Botão -->
+          <div class="afirm__cta">
+            <button class="btn afirm__btn" id="afirmGerar" disabled>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2"/>
+                <path d="M8 21a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2"/>
+                <rect x="8" y="3" width="8" height="18" rx="1"/>
+              </svg>
+              Gerar afirmação
+            </button>
+          </div>
+
+        </div><!-- /afirm__layout -->
+      </div>
+    </section>
+
+    <!-- SEÇÃO 6 — CONTATO -->
+    <section class="slide slide--contato" id="slide-6" data-index="6" aria-label="Contato">
+
+      <!-- Decoração -->
+      <div class="slide__deco" aria-hidden="true">
+        <svg viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="1350" cy="90"  r="110" fill="rgba(255,255,255,0.06)"/>
+          <circle cx="1350" cy="90"  r="65"  fill="rgba(255,255,255,0.05)"/>
+          <!-- Wave inferior -->
+          <path d="M0,600 C300,560 600,640 900,600 C1100,572 1300,620 1440,600 L1440,720 L0,720Z"
+                fill="rgba(255,255,255,0.05)"/>
+          <path d="M0,640 C400,600 800,660 1200,640 C1320,632 1400,650 1440,640 L1440,720 L0,720Z"
+                fill="rgba(255,255,255,0.04)"/>
+          <!-- Traços decorativos esquerda -->
+          <line x1="60"  y1="240" x2="120" y2="240" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+          <line x1="60"  y1="252" x2="100" y2="252" stroke="rgba(255,255,255,0.08)" stroke-width="1.5"/>
+          <line x1="60"  y1="264" x2="90"  y2="264" stroke="rgba(255,255,255,0.06)" stroke-width="1.5"/>
+        </svg>
+      </div>
+
+      <div class="container slide__inner">
+        <div class="contato__layout">
+
+          <!-- Coluna esquerda: texto -->
+          <div class="contato__content">
+            <span class="badge badge--contato">Contato</span>
+            <h2 class="contato__title">Quer conversar ou contribuir?</h2>
+            <p class="contato__desc">
+              Este projeto cresce com a ajuda de quem usa e de quem sabe. Se você é psicólogo(a) e quer contribuir com conteúdo, ou se tem sugestões, fique à vontade.
+            </p>
+            <p class="contato__privacidade">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+              Suas informações não são compartilhadas
+            </p>
+          </div>
+
+          <!-- Coluna direita: formulário -->
+          <div class="contato__form-wrap">
+            <form class="contato__form" id="contatoForm" novalidate>
+
+              <!-- Honeypot anti-spam (oculto de humanos, visível para bots) -->
+              <div class="contato__honeypot" aria-hidden="true">
+                <label for="_gotcha">Deixe este campo em branco</label>
+                <input type="text" name="_gotcha" id="_gotcha" tabindex="-1" autocomplete="off">
+              </div>
+
+              <!-- Nome -->
+              <div class="form-field">
+                <label class="form-label" for="contatoNome">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M6 20v-2a6 6 0 0 1 12 0v2"/></svg>
+                  Nome
+                </label>
+                <input
+                  type="text"
+                  id="contatoNome"
+                  name="nome"
+                  class="form-input"
+                  placeholder="Seu nome"
+                  maxlength="80"
+                  autocomplete="name"
+                  required
+                >
+                <span class="form-erro" id="erroNome" role="alert" hidden></span>
+              </div>
+
+              <!-- E-mail -->
+              <div class="form-field">
+                <label class="form-label" for="contatoEmail">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  E-mail
+                </label>
+                <input
+                  type="email"
+                  id="contatoEmail"
+                  name="email"
+                  class="form-input"
+                  placeholder="seu@email.com"
+                  maxlength="120"
+                  autocomplete="email"
+                  required
+                >
+                <span class="form-erro" id="erroEmail" role="alert" hidden></span>
+              </div>
+
+              <!-- Checkbox psicólogo -->
+              <label class="form-check" for="checkPsicologo">
+                <input type="checkbox" id="checkPsicologo" name="psicologo">
+                <span class="form-check__box" aria-hidden="true"></span>
+                Sou psicólogo(a) e quero contribuir
+              </label>
+
+              <!-- Campo CRP (condicional) -->
+              <div class="form-field form-field--crp" id="campoCRP" hidden>
+                <label class="form-label" for="contatoCRP">
+                  CRP
+                </label>
+                <input
+                  type="text"
+                  id="contatoCRP"
+                  name="crp"
+                  class="form-input"
+                  placeholder="Ex: 06/12345"
+                  maxlength="20"
+                  pattern="^\d{2}/\d{4,6}$"
+                  autocomplete="off"
+                >
+                <span class="form-erro" id="erroCRP" role="alert" hidden></span>
+              </div>
+
+              <!-- Mensagem -->
+              <div class="form-field">
+                <label class="form-label" for="contatoMensagem">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  Mensagem
+                </label>
+                <textarea
+                  id="contatoMensagem"
+                  name="mensagem"
+                  class="form-input form-textarea"
+                  placeholder="O que você gostaria de dizer?"
+                  maxlength="1000"
+                  required
+                ></textarea>
+                <span class="form-erro" id="erroMensagem" role="alert" hidden></span>
+              </div>
+
+              <!-- Feedback de envio -->
+              <div class="form-feedback" id="formFeedback" hidden role="status"></div>
+
+              <!-- Botão enviar -->
+              <button type="submit" class="btn contato__btn-enviar" id="btnEnviar">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 2 11 13"/><path d="M22 2 15 22 11 13 2 9l20-7z"/>
+                </svg>
+                Enviar mensagem
+              </button>
+
+            </form>
+          </div>
+
+        </div><!-- /contato__layout -->
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Indicações de livros e filmes sobre saúde mental, terapia e autoconhecimento, selecionadas de acordo com como você está se sentindo." />
+  <title>Indicações · Saúde Mental Em Foco</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Young+Serif&display=swap" rel="stylesheet" />
+  
+  <link rel="stylesheet" href="css/indicacoes.css">
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/tokens.css" />
+
+
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="ind-header">
+    <div class="container ind-header__inner">
+      <a href="index.html" class="ind-header__back" aria-label="Voltar ao site">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m15 18-6-6 6-6"/>
+        </svg>
+        Voltar
+      </a>
+      <span class="ind-header__logo">Saúde Mental <strong>Em Foco</strong></span>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="sideMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MENU LATERAL -->
+  <div class="menu-overlay" id="menuOverlay" aria-hidden="true"></div>
+  <aside class="side-menu" id="sideMenu" role="dialog" aria-modal="true" aria-label="Navegação">
+    <div class="side-menu__top">
+      <span class="side-menu__label">Navegação</span>
+      <button class="side-menu__close" id="menuClose" aria-label="Fechar menu">&#x2715;</button>
+    </div>
+    <nav class="side-menu__nav">
+      <a href="index.html" class="side-menu__item">
+        <span class="side-menu__icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </span>
+        <span class="side-menu__text"><strong>Home</strong><small>Sobre o projeto</small></span>
+      </a>
+      <a href="buscarajuda.html" class="side-menu__item">
+        <span class="side-menu__icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.1 3 5.5l7 7Z"/></svg>
+        </span>
+        <span class="side-menu__text"><strong>Buscar Ajuda</strong><small>Terapia com valor social</small></span>
+      </a>
+      <a href="arteterapia.html" class="side-menu__item">
+        <span class="side-menu__icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+        </span>
+        <span class="side-menu__text"><strong>Arteterapia</strong><small>Expressão criativa</small></span>
+      </a>
+      <a href="indicacoes.html" class="side-menu__item is-active">
+        <span class="side-menu__icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </span>
+        <span class="side-menu__text"><strong>Indicações</strong><small>Livros e filmes</small></span>
+      </a>
+      <a href="index.html#contato" class="side-menu__item">
+        <span class="side-menu__icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        </span>
+        <span class="side-menu__text"><strong>Contato</strong><small>Fale conosco</small></span>
+      </a>
+    </nav>
+    <p class="side-menu__footer">Saúde Mental Em Foco é um projeto em construção, feito com intenção real.</p>
+  </aside>
+
+  <!-- HERO -->
+  <section class="ind-hero" aria-label="Indicações — introdução">
+    <div class="container ind-hero__inner">
+      <div class="ind-hero__content">
+        <span class="badge badge--verde">Indicações</span>
+        <h1 class="ind-hero__title">
+          Livros e filmes que
+          <em>acompanham seu momento</em>
+        </h1>
+        <p class="ind-hero__desc">
+          Selecione como você está se sentindo e receba uma indicação de leitura ou filme pensada para esse estado emocional.
+        </p>
+      </div>
+      <div class="ind-hero__illustration" aria-hidden="true">
+
+      <img src="assets/img/book-indicacoes.png" alt="Ilustração de livros com capas amarelas, representando as indicações de livros" loading="lazy"/>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO LIVROS -->
+  <section class="ind-section ind-section--livros" id="livros" aria-label="Indicações de livros">
+    <div class="container">
+      <p class="ind-section__label">Leituras</p>
+      <h2 class="ind-section__title">Psicologia Prática</h2>
+      <p class="ind-section__sub">Livros sobre saúde mental, autoconhecimento, temas relacionados a bem estar ou histórias para te inspirar, selecionados de acordo com como você está agora.</p>
+
+      <div class="emocao-grid" role="group" aria-label="Como você está se sentindo?">
+        <button class="emocao-btn" data-emocao="ansioso">Ansioso(a)</button>
+        <button class="emocao-btn" data-emocao="triste">Triste</button>
+        <button class="emocao-btn" data-emocao="sobrecarregado">Sobrecarregado(a)</button>
+        <button class="emocao-btn is-active" data-emocao="bem">Bem</button>
+        <button class="emocao-btn" data-emocao="energizado">Energizado(a)</button>
+        <button class="emocao-btn" data-emocao="confuso">Confuso(a)</button>
+      </div>
+
+      <div class="ind-vazio" id="livrosVazio" aria-live="polite">
+        
+        <p>Selecione como você está se sentindo para receber uma indicação de leitura.</p>
+      </div>
+
+      <article class="ind-card ind-card--livro" id="livrosCard" hidden aria-live="polite">
+        <div class="ind-card__img-wrap">
+          <img id="livrosImg" src="" alt="" loading="lazy" />
+        </div>
+        <div class="ind-card__body">
+          <p class="ind-card__detalhe" id="livrosDetalhe"></p>
+          <h3 class="ind-card__titulo" id="livrosTitulo"></h3>
+          <p class="ind-card__desc" id="livrosDesc"></p>
+          <div class="ind-card__actions">
+            <button class="btn--outline" id="livrosOutra">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 4v6h6"/><path d="M3.51 15a9 9 0 1 0 .49-4.68"/></svg>
+              Ver outra indicação
+            </button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- SEÇÃO FILMES -->
+  <section class="ind-section ind-section--filmes" id="filmes" aria-label="Indicações de filmes">
+    <div class="container">
+      <p class="ind-section__label">Narrativas Visuais</p>
+      <h2 class="ind-section__title">Cinema e saúde mental</h2>
+      <p class="ind-section__sub">Filmes que tocam em temas emocionais com profundidade, uma forma de se sentir visto e compreendido.</p>
+
+      <div class="emocao-grid" role="group" aria-label="Como você está se sentindo?">
+        <button class="emocao-btn" data-emocao="ansioso">Ansioso(a)</button>
+        <button class="emocao-btn" data-emocao="triste">Triste</button>
+        <button class="emocao-btn" data-emocao="sobrecarregado">Sobrecarregado(a)</button>
+        <button class="emocao-btn is-active" data-emocao="bem">Bem</button>
+        <button class="emocao-btn" data-emocao="energizado">Energizado(a)</button>
+        <button class="emocao-btn" data-emocao="confuso">Confuso(a)</button>
+      </div>
+
+      <div class="ind-vazio" id="filmesVazio" aria-live="polite">
+        <div class="ind-vazio__icon" aria-hidden="true">
+
+        </div>
+        <p>Selecione como você está se sentindo para receber uma indicação de filme.</p>
+      </div>
+
+      <article class="ind-card ind-card--filme" id="filmesCard" hidden aria-live="polite">
+        <div class="ind-card__img-wrap">
+          <img id="filmesImg" src="" alt="" loading="lazy" />
+        </div>
+        <div class="ind-card__body">
+          <p class="ind-card__detalhe" id="filmesDetalhe"></p>
+          <h3 class="ind-card__titulo" id="filmesTitulo"></h3>
+          <p class="ind-card__desc" id="filmesDesc"></p>
+          <div class="ind-card__actions">
+            <button class="btn--outline" id="filmesOutra">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 4v6h6"/><path d="M3.51 15a9 9 0 1 0 .49-4.68"/></svg>
+              Ver outra indicação
+            </button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="ind-footer">
+    <div class="container">
+      <p>Saúde Mental Em Foco · <a href="index.html">Voltar ao início</a></p>
+    </div>
+  </footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/indicacoes.js"></script>
+
+</body>
+</html>
